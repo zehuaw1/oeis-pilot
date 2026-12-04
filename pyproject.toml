@@ -1,0 +1,29 @@
+[project]
+name = "oeispilot"
+version = "0.1.0"
+description = "Is human-like number-game generalization Bayesian? OEIS hypothesis spaces and prior-free tests on an LLM"
+readme = "README.md"
+authors = [
+    { name = "Zehua Wang", email = "zehuaw@mit.edu" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.4",
+    "pandas>=3.1.0",
+    "scipy>=1.18.1",
+    "torch>=2.11.0",
+]
+
+
+[build-system]
+requires = ["uv_build>=0.9.26,<0.10.0"]
+build-backend = "uv_build"
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }

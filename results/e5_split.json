@@ -1,0 +1,15 @@
+{
+ "n_sets": 91536,
+ "n_train_before": 82383,
+ "n_heldout_before": 9153,
+ "n_family_dropped": 1129,
+ "n_family_dropped_train": 1009,
+ "n_family_dropped_heldout": 120,
+ "n_train": 81374,
+ "n_heldout": 9033,
+ "regime_sizes": {
+  "0.01": 814,
+  "0.1": 8138,
+  "1.0": 81374
+ }
+}

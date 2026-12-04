@@ -1,0 +1,15 @@
+{
+ "prep": false,
+ "enc": "token",
+ "frac": 1.0,
+ "steps": 100000,
+ "batch": 2048,
+ "lr": 0.001,
+ "seed": 0,
+ "max_minutes": 55,
+ "shuffle": true,
+ "name": "token_f1.0_s0_shuffled",
+ "n_params": 1017572,
+ "n_train_sets": 81374,
+ "host": "bos14-node-139.bos14.internal"
+}

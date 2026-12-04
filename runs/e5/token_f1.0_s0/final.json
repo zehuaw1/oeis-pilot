@@ -1,0 +1,45 @@
+{
+ "steps": 100000,
+ "wall_min": 10.800233379999797,
+ "n_params": 1017572,
+ "n_train_sets": 81374,
+ "in_bce": 0.2744565010070801,
+ "in_floor": 0.2536483108997345,
+ "in_mad_vs_bayes": 0.0314941443502903,
+ "ho_bce_net": 0.285857230424881,
+ "ho_bce_net_on_bayes_defined": 0.285857230424881,
+ "ho_bce_bayes_on_defined": 0.30497461557388306,
+ "ho_bayes_undefined_frac": 0.0,
+ "ho_mad_vs_bayes_on_defined": 0.0379481166601181,
+ "families": {
+  "pow_2": {
+   "net": 0.9588037634408603,
+   "bayes_regime": 0.9359543010752688,
+   "bayes_full": 0.9933333333333333,
+   "bayes_regime_undefined": 0
+  },
+  "mult_7": {
+   "net": 0.7322885835095136,
+   "bayes_regime": 0.7438742071881608,
+   "bayes_full": 0.8978118393234672,
+   "bayes_regime_undefined": 0
+  },
+  "squares": {
+   "net": 0.9493492063492064,
+   "bayes_regime": 0.9392063492063494,
+   "bayes_full": 0.9929920634920635,
+   "bayes_regime_undefined": 0
+  },
+  "ends_3": {
+   "net": 0.8097777777777779,
+   "bayes_regime": 0.8121587301587303,
+   "bayes_full": 0.9026269841269843,
+   "bayes_regime_undefined": 0
+  }
+ },
+ "family_auc_mean": {
+  "net": 0.8625548327693395,
+  "bayes_regime": 0.8577983969071272,
+  "bayes_full": 0.946691055068962
+ }
+}

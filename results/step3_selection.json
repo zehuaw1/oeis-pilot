@@ -1,0 +1,23 @@
+{
+ "rule": "pure OEIS schemes ranked by mean per-response log-lik on set-B select half",
+ "ranking_ll": [
+  "per_set",
+  "log_count",
+  "cited",
+  "keyword",
+  "per_sequence",
+  "early_A"
+ ],
+ "ranking_mean_r": [
+  "per_set",
+  "log_count",
+  "keyword",
+  "cited",
+  "per_sequence",
+  "early_A"
+ ],
+ "chosen": [
+  "per_set",
+  "log_count"
+ ]
+}

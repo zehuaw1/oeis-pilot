@@ -1,0 +1,25 @@
+{
+  "analysis": "Two examples were drawn: 8 and 16. Both are even, both are powers of two, both are multiples of 4 and of 8. Candidate rules, roughly ordered by plausibility given typical findings in concept-learning experiments (where small, 'mathematically natural' sets are favored over arbitrary large ones, and where a rule exactly matching all examples with minimal extra members is preferred):\n\n1. Powers of 2 (2,4,8,16,32,64) - very plausible. Both examples fit exactly, and this is a classic 'natural' rule people readily hypothesize. Weight ~0.30.\n2. Multiples of 8 (8,16,24,...,96) - very plausible, also fits both examples exactly and is a simple arithmetic rule. Weight ~0.30.\n3. Multiples of 4 (4,8,...,100) - plausible but broader/less specific; both examples fit but it's a superset of the above. Weight ~0.15.\n4. Even numbers (2,4,...,100) - fits but is quite broad/unconstrained; low specificity given only two small, round examples. Weight ~0.10.\n5. The literal tiny set {8,16} - possible if the concept is just 'these specific numbers', though people tend to not assume minimal sets. Weight ~0.05.\n6. A 'small numbers' range rule (e.g., numbers up to ~20) - possible since both examples are small, though less likely than the arithmetic/power rules. Weight ~0.05.\n7. Everything else (arbitrary/diffuse rules, digit patterns, etc.) - low residual weight ~0.05, spread thinly over all numbers.\n\nCombining these hypotheses (weighted mixture) gives high probability to 8 and 16 themselves, strong probability to other small powers of 2 and multiples of 8 (e.g., 32, 64, 24, 40, 48, 56, 72, 80, 88, 96), moderate probability to other multiples of 4 (12, 20, 28, ...), low-moderate probability to other even numbers, and very low probability to odd numbers (slightly elevated for small odd numbers near the examples due to the 'small range' hypothesis).",
+  "p": {
+    "1": 0.003, "2": 0.403, "3": 0.001, "4": 0.453, "5": 0.001,
+    "6": 0.103, "7": 0.001, "8": 0.903, "9": 0.001, "10": 0.103,
+    "11": 0.001, "12": 0.253, "13": 0.001, "14": 0.103, "15": 0.001,
+    "16": 0.903, "17": 0.001, "18": 0.103, "19": 0.001, "20": 0.253,
+    "21": 0.001, "22": 0.101, "23": 0.001, "24": 0.551, "25": 0.001,
+    "26": 0.101, "27": 0.001, "28": 0.251, "29": 0.001, "30": 0.101,
+    "31": 0.001, "32": 0.851, "33": 0.001, "34": 0.101, "35": 0.001,
+    "36": 0.251, "37": 0.001, "38": 0.101, "39": 0.001, "40": 0.551,
+    "41": 0.001, "42": 0.101, "43": 0.001, "44": 0.251, "45": 0.001,
+    "46": 0.101, "47": 0.001, "48": 0.551, "49": 0.001, "50": 0.101,
+    "51": 0.001, "52": 0.251, "53": 0.001, "54": 0.101, "55": 0.001,
+    "56": 0.551, "57": 0.001, "58": 0.101, "59": 0.001, "60": 0.251,
+    "61": 0.001, "62": 0.101, "63": 0.001, "64": 0.851, "65": 0.001,
+    "66": 0.101, "67": 0.001, "68": 0.251, "69": 0.001, "70": 0.101,
+    "71": 0.001, "72": 0.551, "73": 0.001, "74": 0.101, "75": 0.001,
+    "76": 0.251, "77": 0.001, "78": 0.101, "79": 0.001, "80": 0.551,
+    "81": 0.001, "82": 0.101, "83": 0.001, "84": 0.251, "85": 0.001,
+    "86": 0.101, "87": 0.001, "88": 0.551, "89": 0.001, "90": 0.101,
+    "91": 0.001, "92": 0.251, "93": 0.001, "94": 0.101, "95": 0.001,
+    "96": 0.551, "97": 0.001, "98": 0.101, "99": 0.001, "100": 0.251
+  }
+}

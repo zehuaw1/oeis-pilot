@@ -1,0 +1,130 @@
+{
+ "per_set_S_s0|math_consistent": {
+  "n": 215,
+  "net_mean_r": 0.4438345451375251,
+  "bayes_mean_r": 0.4573304461526762,
+  "tenenbaum_mean_r": 0.640383519107119,
+  "frac_net_better": 0.5255813953488372,
+  "wilcoxon_p": 0.6198642692017292
+ },
+ "per_set_S_s0|not_math_consistent": {
+  "n": 40,
+  "net_mean_r": 0.23043545203230603,
+  "bayes_mean_r": 0.24817976817253623,
+  "tenenbaum_mean_r": 0.3954414332105701,
+  "frac_net_better": 0.475,
+  "wilcoxon_p": 0.8160389817658142
+ },
+ "per_set_M_s0|math_consistent": {
+  "n": 215,
+  "net_mean_r": 0.45584893705425555,
+  "bayes_mean_r": 0.4573304461526762,
+  "tenenbaum_mean_r": 0.640383519107119,
+  "frac_net_better": 0.5348837209302325,
+  "wilcoxon_p": 0.2589136214470429
+ },
+ "per_set_M_s0|not_math_consistent": {
+  "n": 40,
+  "net_mean_r": 0.24806528691648558,
+  "bayes_mean_r": 0.24817976817253623,
+  "tenenbaum_mean_r": 0.3954414332105701,
+  "frac_net_better": 0.45,
+  "wilcoxon_p": 0.9628961195248849
+ },
+ "per_set_L_s0|math_consistent": {
+  "n": 215,
+  "net_mean_r": 0.4557347694802518,
+  "bayes_mean_r": 0.4573304461526762,
+  "tenenbaum_mean_r": 0.640383519107119,
+  "frac_net_better": 0.48372093023255813,
+  "wilcoxon_p": 0.3497138060344569
+ },
+ "per_set_L_s0|not_math_consistent": {
+  "n": 40,
+  "net_mean_r": 0.25096649768154117,
+  "bayes_mean_r": 0.24817976817253623,
+  "tenenbaum_mean_r": 0.3954414332105701,
+  "frac_net_better": 0.55,
+  "wilcoxon_p": 0.3753805605592788
+ },
+ "per_set_M_long|math_consistent": {
+  "n": 215,
+  "net_mean_r": 0.4549937268855865,
+  "bayes_mean_r": 0.4573304461526762,
+  "tenenbaum_mean_r": 0.640383519107119,
+  "frac_net_better": 0.4558139534883721,
+  "wilcoxon_p": 0.11134992953292967
+ },
+ "per_set_M_long|not_math_consistent": {
+  "n": 40,
+  "net_mean_r": 0.250371696370983,
+  "bayes_mean_r": 0.24817976817253623,
+  "tenenbaum_mean_r": 0.3954414332105701,
+  "frac_net_better": 0.55,
+  "wilcoxon_p": 0.3826448613508546
+ },
+ "per_set_L_long|math_consistent": {
+  "n": 215,
+  "net_mean_r": 0.45601081728298987,
+  "bayes_mean_r": 0.4573304461526762,
+  "tenenbaum_mean_r": 0.640383519107119,
+  "frac_net_better": 0.5023255813953489,
+  "wilcoxon_p": 0.5462729553460499
+ },
+ "per_set_L_long|not_math_consistent": {
+  "n": 40,
+  "net_mean_r": 0.24883782845301497,
+  "bayes_mean_r": 0.24817976817253623,
+  "tenenbaum_mean_r": 0.3954414332105701,
+  "frac_net_better": 0.65,
+  "wilcoxon_p": 0.1537894909415627
+ },
+ "log_count_S_s0|math_consistent": {
+  "n": 215,
+  "net_mean_r": 0.4386499034908826,
+  "bayes_mean_r": 0.4526125709898019,
+  "tenenbaum_mean_r": 0.640383519107119,
+  "frac_net_better": 0.5162790697674419,
+  "wilcoxon_p": 0.43817891005079235
+ },
+ "log_count_S_s0|not_math_consistent": {
+  "n": 40,
+  "net_mean_r": 0.23212458213322754,
+  "bayes_mean_r": 0.24974645421921124,
+  "tenenbaum_mean_r": 0.3954414332105701,
+  "frac_net_better": 0.525,
+  "wilcoxon_p": 0.8890015714441688
+ },
+ "log_count_M_s0|math_consistent": {
+  "n": 215,
+  "net_mean_r": 0.44955292777226785,
+  "bayes_mean_r": 0.4526125709898019,
+  "tenenbaum_mean_r": 0.640383519107119,
+  "frac_net_better": 0.5116279069767442,
+  "wilcoxon_p": 0.9197556124568754
+ },
+ "log_count_M_s0|not_math_consistent": {
+  "n": 40,
+  "net_mean_r": 0.24921990916900422,
+  "bayes_mean_r": 0.24974645421921124,
+  "tenenbaum_mean_r": 0.3954414332105701,
+  "frac_net_better": 0.475,
+  "wilcoxon_p": 0.9628961195248849
+ },
+ "log_count_L_s0|math_consistent": {
+  "n": 215,
+  "net_mean_r": 0.4512580810156639,
+  "bayes_mean_r": 0.4526125709898019,
+  "tenenbaum_mean_r": 0.640383519107119,
+  "frac_net_better": 0.5069767441860465,
+  "wilcoxon_p": 0.7334421486940184
+ },
+ "log_count_L_s0|not_math_consistent": {
+  "n": 40,
+  "net_mean_r": 0.2507564925257613,
+  "bayes_mean_r": 0.24974645421921124,
+  "tenenbaum_mean_r": 0.3954414332105701,
+  "frac_net_better": 0.525,
+  "wilcoxon_p": 0.7749952346202917
+ }
+}

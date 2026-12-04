@@ -1,0 +1,25 @@
+{
+  "analysis": "Only one example (93) was observed, so inference must rely on the kinds of concepts people typically use in these number-game experiments (Tenenbaum-style): mathematical properties (multiples, powers, primes, digit patterns) and magnitude-based rules (intervals/ranges). Candidates: (1) 'multiples of 3' - 93=3*31, a clean, simple arithmetic rule, quite plausible since 93 is a multiple of a small number; moderately high plausibility. (2) 'multiples of 31' - also exactly true but 31 is a less 'natural' base to pick as a rule, lower plausibility than multiples of 3 but still consistent. (3) 'numbers ending in 3' - a salient digit-based rule (3,13,23,...,93); plausible since humans often notice last-digit patterns. (4) 'numbers in the 90s' or 'large numbers near 100' - a magnitude/interval rule; plausible since 93 is close to 100, a salient endpoint-anchored range. (5) 'odd numbers' - 93 is odd; very weak/unconstraining rule, low specific plausibility relative to more specific rules but should get some residual mass. (6) 'all numbers 1-100' - trivially consistent but the experiment implies a non-trivial subset, so this gets some but not dominant weight. (7) 'primes' - 93 is NOT prime (3x31), so this rule is ruled out / given ~0 weight. (8) 'powers of some base' or 'perfect squares/cubes' - 93 is none of these, ruled out. (9) 'multiples of 93' - true but a degenerate/overly narrow rule with only 93 and maybe nothing else <=100 besides itself (93*2=186>100), making it behave almost like a singleton rule - some plausibility but limited since it predicts almost nothing else. Combining these rules with typical human-like weighting (favoring simple arithmetic/digit rules and nearby magnitudes over one-off coincidences), I distribute probability mass heavily among multiples of 3, numbers ending in 3, and numbers in the 80-100 range, with lower residual probability for odd numbers and a small uniform baseline for everything else, and near-zero for numbers that are neither near 93 nor share its salient properties (multiple of 3, ends in 3) and are also primes, perfect squares or far from 93 in an otherwise unremarkable way.",
+  "p": {
+    "1": 0.05, "2": 0.03, "3": 0.35, "4": 0.03, "5": 0.04,
+    "6": 0.35, "7": 0.03, "8": 0.03, "9": 0.35, "10": 0.03,
+    "11": 0.04, "12": 0.3, "13": 0.3, "14": 0.03, "15": 0.35,
+    "16": 0.03, "17": 0.03, "18": 0.3, "19": 0.03, "20": 0.03,
+    "21": 0.35, "22": 0.03, "23": 0.3, "24": 0.3, "25": 0.03,
+    "26": 0.03, "27": 0.35, "28": 0.03, "29": 0.03, "30": 0.3,
+    "31": 0.3, "32": 0.03, "33": 0.35, "34": 0.03, "35": 0.03,
+    "36": 0.3, "37": 0.03, "38": 0.03, "39": 0.35, "40": 0.03,
+    "41": 0.04, "42": 0.3, "43": 0.3, "44": 0.03, "45": 0.35,
+    "46": 0.03, "47": 0.03, "48": 0.3, "49": 0.03, "50": 0.03,
+    "51": 0.35, "52": 0.03, "53": 0.3, "54": 0.3, "55": 0.03,
+    "56": 0.03, "57": 0.35, "58": 0.03, "59": 0.03, "60": 0.3,
+    "61": 0.03, "62": 0.05, "63": 0.35, "64": 0.03, "65": 0.03,
+    "66": 0.3, "67": 0.03, "68": 0.03, "69": 0.35, "70": 0.03,
+    "71": 0.04, "72": 0.3, "73": 0.35, "74": 0.08, "75": 0.35,
+    "76": 0.08, "77": 0.08, "78": 0.3, "79": 0.08, "80": 0.1,
+    "81": 0.35, "82": 0.1, "83": 0.4, "84": 0.3, "85": 0.1,
+    "86": 0.1, "87": 0.4, "88": 0.1, "89": 0.15, "90": 0.35,
+    "91": 0.2, "92": 0.2, "93": 0.95, "94": 0.2, "95": 0.35,
+    "96": 0.35, "97": 0.15, "98": 0.1, "99": 0.4, "100": 0.1
+  }
+}

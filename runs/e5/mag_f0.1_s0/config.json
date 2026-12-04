@@ -1,0 +1,14 @@
+{
+ "prep": false,
+ "enc": "mag",
+ "frac": 0.1,
+ "steps": 100000,
+ "batch": 2048,
+ "lr": 0.001,
+ "seed": 0,
+ "max_minutes": 55,
+ "name": "mag_f0.1_s0",
+ "n_params": 1006052,
+ "n_train_sets": 8138,
+ "host": "bos14-node-118.bos14.internal"
+}

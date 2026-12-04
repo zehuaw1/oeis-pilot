@@ -1,0 +1,23 @@
+{
+ "scheme": "log_count",
+ "size": "M",
+ "steps": 100000,
+ "batch": 2048,
+ "lr": 0.001,
+ "wd": 0.01,
+ "warmup": 1000,
+ "seed": 0,
+ "holdout_pow2": false,
+ "eval_every": 2000,
+ "max_minutes": 55,
+ "name": "log_count_M_s0",
+ "prep_only": false,
+ "n_params": 1017572,
+ "d_model": 128,
+ "layers": 5,
+ "heads": 4,
+ "n_sets": 94228,
+ "bayes_floor_bce": 0.2243129014968872,
+ "removed_sets": [],
+ "host": "bos14-node-128.bos14.internal"
+}

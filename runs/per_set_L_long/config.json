@@ -1,0 +1,23 @@
+{
+ "scheme": "per_set",
+ "size": "L",
+ "steps": 200000,
+ "batch": 2048,
+ "lr": 0.001,
+ "wd": 0.01,
+ "warmup": 1000,
+ "seed": 0,
+ "holdout_pow2": false,
+ "eval_every": 2000,
+ "max_minutes": 58.0,
+ "name": "per_set_L_long",
+ "prep_only": false,
+ "n_params": 9929060,
+ "d_model": 320,
+ "layers": 8,
+ "heads": 8,
+ "n_sets": 94228,
+ "bayes_floor_bce": 0.24864962697029114,
+ "removed_sets": [],
+ "host": "bos14-node-129.bos14.internal"
+}

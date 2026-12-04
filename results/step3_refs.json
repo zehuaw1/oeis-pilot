@@ -1,0 +1,30 @@
+{
+ "constant_0.5": {
+  "mean_r": NaN,
+  "median_r": NaN,
+  "pooled_r": NaN,
+  "mean_ll": -0.6931471805599443,
+  "n_defined": 255,
+  "n": 255
+ },
+ "constant_human_base_rate": {
+  "base_rate": 0.3178034470113678,
+  "mean_r": NaN,
+  "median_r": NaN,
+  "pooled_r": NaN,
+  "mean_ll": -0.6252026578715734,
+  "n_defined": 255,
+  "n": 255
+ },
+ "oracle_human_p_yes_insample": {
+  "mean_r": 1.0,
+  "median_r": 1.0,
+  "pooled_r": 0.9999999999999997,
+  "mean_ll": -0.4529869125148633,
+  "n_defined": 255,
+  "n": 255
+ },
+ "split_half_mean_r": 0.5378856339478475,
+ "split_half_spearman_brown": 0.699513178450158,
+ "subjects_per_set_median": 35.0
+}

@@ -1,0 +1,70 @@
+host=bos14-node-119 args=scripts/e5_train.py --enc mag --frac 1.0
+NVIDIA GeForce RTX 5090, 575.57.08
+{"prep": false, "enc": "mag", "frac": 1.0, "steps": 100000, "batch": 2048, "lr": 0.001, "seed": 0, "max_minutes": 55, "name": "mag_f1.0_s0", "n_params": 1006052, "n_train_sets": 81374, "host": "bos14-node-119.bos14.internal"}
+/home/zehua/oeis-pilot/src/oeispilot/bayes.py:93: UserWarning: Specified kernel cache directory could not be created! This disables kernel caching. Specified directory is /home/zehua/.cache/torch/kernels. This warning will appear only once per process. (Triggered internally at /pytorch/aten/src/ATen/native/cuda/jit_utils.cpp:1505.)
+  ff = torch.lgamma(s + 1) - torch.lgamma(torch.clamp(s - nn_ + 1, min=1.0))
+{"step": 5000, "min": 0.548025647799174, "train_loss": 0.2780143618583679, "in_bce": 0.286568820476532, "floor": 0.2536483108997345, "heldout_set_bce": 0.28453704714775085}
+{"step": 10000, "min": 1.0845129251480103, "train_loss": 0.2742992341518402, "in_bce": 0.284265398979187, "floor": 0.2536483108997345, "heldout_set_bce": 0.2847903072834015}
+{"step": 15000, "min": 1.6217748721440632, "train_loss": 0.2898033559322357, "in_bce": 0.28257888555526733, "floor": 0.2536483108997345, "heldout_set_bce": 0.2837451696395874}
+{"step": 20000, "min": 2.159189522266388, "train_loss": 0.2813735008239746, "in_bce": 0.2814507782459259, "floor": 0.2536483108997345, "heldout_set_bce": 0.2843163013458252}
+{"step": 25000, "min": 2.696906812985738, "train_loss": 0.27072060108184814, "in_bce": 0.2813092768192291, "floor": 0.2536483108997345, "heldout_set_bce": 0.2849023640155792}
+{"step": 30000, "min": 3.2360525767008466, "train_loss": 0.27675941586494446, "in_bce": 0.2802003026008606, "floor": 0.2536483108997345, "heldout_set_bce": 0.28457704186439514}
+{"step": 35000, "min": 3.7754793683687846, "train_loss": 0.27655911445617676, "in_bce": 0.2792285680770874, "floor": 0.2536483108997345, "heldout_set_bce": 0.28488755226135254}
+{"step": 40000, "min": 4.314718782901764, "train_loss": 0.279696524143219, "in_bce": 0.2791317403316498, "floor": 0.2536483108997345, "heldout_set_bce": 0.28428906202316284}
+{"step": 45000, "min": 4.8541717529296875, "train_loss": 0.2730900049209595, "in_bce": 0.278876930475235, "floor": 0.2536483108997345, "heldout_set_bce": 0.28548458218574524}
+{"step": 50000, "min": 5.393530650933584, "train_loss": 0.2761760950088501, "in_bce": 0.277795672416687, "floor": 0.2536483108997345, "heldout_set_bce": 0.28455421328544617}
+{"step": 55000, "min": 5.933189109961192, "train_loss": 0.28082674741744995, "in_bce": 0.27767500281333923, "floor": 0.2536483108997345, "heldout_set_bce": 0.28415679931640625}
+{"step": 60000, "min": 6.4727001786231995, "train_loss": 0.2861919701099396, "in_bce": 0.2771982252597809, "floor": 0.2536483108997345, "heldout_set_bce": 0.2843424379825592}
+{"step": 65000, "min": 7.012226219971975, "train_loss": 0.27901169657707214, "in_bce": 0.27705347537994385, "floor": 0.2536483108997345, "heldout_set_bce": 0.2844995856285095}
+{"step": 70000, "min": 7.55187506278356, "train_loss": 0.28671982884407043, "in_bce": 0.2768850028514862, "floor": 0.2536483108997345, "heldout_set_bce": 0.2848500907421112}
+{"step": 75000, "min": 8.091394861539206, "train_loss": 0.2741287052631378, "in_bce": 0.27662986516952515, "floor": 0.2536483108997345, "heldout_set_bce": 0.28504493832588196}
+{"step": 80000, "min": 8.630705213546753, "train_loss": 0.26904723048210144, "in_bce": 0.2758215367794037, "floor": 0.2536483108997345, "heldout_set_bce": 0.28533825278282166}
+{"step": 85000, "min": 9.170178087552388, "train_loss": 0.2717364728450775, "in_bce": 0.2756370007991791, "floor": 0.2536483108997345, "heldout_set_bce": 0.2846432626247406}
+{"step": 90000, "min": 9.709429681301117, "train_loss": 0.274236261844635, "in_bce": 0.2754274606704712, "floor": 0.2536483108997345, "heldout_set_bce": 0.28493982553482056}
+{"step": 95000, "min": 10.248844023545583, "train_loss": 0.2716924250125885, "in_bce": 0.27539750933647156, "floor": 0.2536483108997345, "heldout_set_bce": 0.2850727140903473}
+{"step": 100000, "min": 10.788196138540904, "train_loss": 0.28143611550331116, "in_bce": 0.27533259987831116, "floor": 0.2536483108997345, "heldout_set_bce": 0.2852683961391449}
+{
+ "steps": 100000,
+ "wall_min": 10.789129519462586,
+ "n_params": 1006052,
+ "n_train_sets": 81374,
+ "in_bce": 0.27533259987831116,
+ "in_floor": 0.2536483108997345,
+ "in_mad_vs_bayes": 0.03255964070558548,
+ "ho_bce_net": 0.2852683961391449,
+ "ho_bce_net_on_bayes_defined": 0.2852683961391449,
+ "ho_bce_bayes_on_defined": 0.30497461557388306,
+ "ho_bayes_undefined_frac": 0.0,
+ "ho_mad_vs_bayes_on_defined": 0.039036329835653305,
+ "families": {
+  "pow_2": {
+   "net": 0.9599327956989248,
+   "bayes_regime": 0.9359543010752688,
+   "bayes_full": 0.9933333333333333,
+   "bayes_regime_undefined": 0
+  },
+  "mult_7": {
+   "net": 0.7533298097251585,
+   "bayes_regime": 0.7438742071881608,
+   "bayes_full": 0.8978118393234672,
+   "bayes_regime_undefined": 0
+  },
+  "squares": {
+   "net": 0.9467619047619048,
+   "bayes_regime": 0.9392063492063494,
+   "bayes_full": 0.9929920634920635,
+   "bayes_regime_undefined": 0
+  },
+  "ends_3": {
+   "net": 0.8043888888888888,
+   "bayes_regime": 0.8121587301587303,
+   "bayes_full": 0.9026269841269843,
+   "bayes_regime_undefined": 0
+  }
+ },
+ "family_auc_mean": {
+  "net": 0.8661033497687192,
+  "bayes_regime": 0.8577983969071272,
+  "bayes_full": 0.946691055068962
+ }
+}

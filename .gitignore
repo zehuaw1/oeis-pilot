@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Downloaded third-party data (see README for how to fetch)
+raw/
+
+# Large rebuildable files
+# data/names.json is rebuilt by scripts/step1_build_env.py from raw/names.gz
+data/names.json
+# local XeTeX preview; build paper/main.tex with pdflatex
+paper/preview.pdf
+
+# Editor / OS
+.DS_Store
+*.swp
+.ipynb_checkpoints/

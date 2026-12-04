@@ -1,0 +1,1910 @@
+{
+ "interval_mass": {
+  "per_sequence": {
+   "contiguous": 0.007310874444395547,
+   "contiguous_len_le20": 0.006799278264313691,
+   "dense80": 0.005291994895040267
+  },
+  "per_set": {
+   "contiguous": 0.001549433289468099,
+   "contiguous_len_le20": 0.00111431846160377,
+   "dense80": 0.0038948083372246055
+  },
+  "log_count": {
+   "contiguous": 0.002659965340174105,
+   "contiguous_len_le20": 0.002101637588294895,
+   "dense80": 0.004239621858179582
+  },
+  "early_A": {
+   "contiguous": 0.013907284768211918,
+   "contiguous_len_le20": 0.013079470198675497,
+   "dense80": 0.012086092715231787
+  },
+  "keyword": {
+   "contiguous": 0.007461809635722678,
+   "contiguous_len_le20": 0.007148452800626713,
+   "dense80": 0.00399529964747356
+  },
+  "cited": {
+   "contiguous": 0.005552736867544119,
+   "contiguous_len_le20": 0.005214965396090047,
+   "dense80": 0.005070811881076178
+  }
+ },
+ "n_contiguous_sets": 146,
+ "n_possible_intervals_len_ge2": 4950,
+ "top_contiguous": [
+  [
+   1,
+   2,
+   368
+  ],
+  [
+   1,
+   9,
+   169
+  ],
+  [
+   2,
+   3,
+   82
+  ],
+  [
+   1,
+   3,
+   60
+  ],
+  [
+   1,
+   4,
+   46
+  ],
+  [
+   1,
+   5,
+   37
+  ],
+  [
+   1,
+   7,
+   29
+  ],
+  [
+   1,
+   6,
+   28
+  ],
+  [
+   1,
+   8,
+   26
+  ],
+  [
+   1,
+   10,
+   16
+  ],
+  [
+   26,
+   27,
+   16
+  ],
+  [
+   3,
+   4,
+   16
+  ],
+  [
+   30,
+   31,
+   15
+  ],
+  [
+   28,
+   29,
+   14
+  ],
+  [
+   29,
+   30,
+   14
+  ],
+  [
+   10,
+   11,
+   13
+  ],
+  [
+   27,
+   28,
+   13
+  ],
+  [
+   1,
+   11,
+   12
+  ],
+  [
+   1,
+   12,
+   12
+  ],
+  [
+   25,
+   26,
+   12
+  ],
+  [
+   4,
+   5,
+   11
+  ],
+  [
+   1,
+   100,
+   10
+  ],
+  [
+   20,
+   21,
+   10
+  ],
+  [
+   1,
+   15,
+   9
+  ],
+  [
+   21,
+   22,
+   9
+  ],
+  [
+   22,
+   23,
+   9
+  ],
+  [
+   23,
+   24,
+   9
+  ],
+  [
+   24,
+   25,
+   9
+  ],
+  [
+   1,
+   26,
+   8
+  ],
+  [
+   12,
+   13,
+   8
+  ]
+ ],
+ "n_contiguous_len_le20": 105,
+ "classic": {
+  "odds": {
+   "size": 50,
+   "present": true,
+   "n_seqs": 15,
+   "per_sequence": {
+    "rank": 1005,
+    "weight": 8.251551291642829e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 1005,
+    "weight": 3.571133487058441e-05
+   },
+   "early_A": {
+    "rank": 284,
+    "weight": 0.00033112582781456954
+   },
+   "keyword": {
+    "rank": 528,
+    "weight": 0.00013709361535448492
+   },
+   "cited": {
+    "rank": 30,
+    "weight": 0.0017058165943308098
+   }
+  },
+  "evens": {
+   "size": 50,
+   "present": true,
+   "n_seqs": 6,
+   "per_sequence": {
+    "rank": 2617,
+    "weight": 3.3006205166571316e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 2617,
+    "weight": 2.5063597930545622e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 2267,
+    "weight": 3.916960438699569e-05
+   },
+   "cited": {
+    "rank": 66,
+    "weight": 0.0010076613353420607
+   }
+  },
+  "squares": {
+   "size": 10,
+   "present": true,
+   "n_seqs": 32,
+   "per_sequence": {
+    "rank": 425,
+    "weight": 0.00017603309422171368
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 425,
+    "weight": 4.503551190390412e-05
+   },
+   "early_A": {
+    "rank": 284,
+    "weight": 0.00033112582781456954
+   },
+   "keyword": {
+    "rank": 255,
+    "weight": 0.000254602428515472
+   },
+   "cited": {
+    "rank": 9,
+    "weight": 0.004697708665746157
+   }
+  },
+  "cubes": {
+   "size": 4,
+   "present": true,
+   "n_seqs": 28,
+   "per_sequence": {
+    "rank": 507,
+    "weight": 0.00015402895744399947
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 507,
+    "weight": 4.337124652798391e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 528,
+    "weight": 0.00013709361535448492
+   },
+   "cited": {
+    "rank": 35,
+    "weight": 0.0015842753953975457
+   }
+  },
+  "primes": {
+   "size": 25,
+   "present": true,
+   "n_seqs": 63,
+   "per_sequence": {
+    "rank": 192,
+    "weight": 0.0003465651542489988
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 192,
+    "weight": 5.356700230587661e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 94,
+    "weight": 0.0005287896592244418
+   },
+   "cited": {
+    "rank": 1,
+    "weight": 0.014935434771241091
+   }
+  },
+  "mult_3": {
+   "size": 33,
+   "present": true,
+   "n_seqs": 6,
+   "per_sequence": {
+    "rank": 2617,
+    "weight": 3.3006205166571316e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 2617,
+    "weight": 2.5063597930545622e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 1501,
+    "weight": 5.8754406580493536e-05
+   },
+   "cited": {
+    "rank": 248,
+    "weight": 0.0003886491826354372
+   }
+  },
+  "mult_4": {
+   "size": 25,
+   "present": true,
+   "n_seqs": 6,
+   "per_sequence": {
+    "rank": 2617,
+    "weight": 3.3006205166571316e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 2617,
+    "weight": 2.5063597930545622e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 809,
+    "weight": 9.792401096748923e-05
+   },
+   "cited": {
+    "rank": 375,
+    "weight": 0.00028972029978278045
+   }
+  },
+  "mult_5": {
+   "size": 20,
+   "present": true,
+   "n_seqs": 8,
+   "per_sequence": {
+    "rank": 1939,
+    "weight": 4.400827355542842e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 1939,
+    "weight": 2.8300563310286048e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 642,
+    "weight": 0.00011750881316098707
+   },
+   "cited": {
+    "rank": 797,
+    "weight": 0.0001483933242789851
+   }
+  },
+  "mult_6": {
+   "size": 16,
+   "present": true,
+   "n_seqs": 4,
+   "per_sequence": {
+    "rank": 3892,
+    "weight": 2.200413677771421e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 3892,
+    "weight": 2.072978793548517e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 1501,
+    "weight": 5.8754406580493536e-05
+   },
+   "cited": {
+    "rank": 589,
+    "weight": 0.00019220468668516166
+   }
+  },
+  "mult_7": {
+   "size": 14,
+   "present": true,
+   "n_seqs": 3,
+   "per_sequence": {
+    "rank": 5119,
+    "weight": 1.6503102583285658e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 5119,
+    "weight": 1.7855667435292206e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 2267,
+    "weight": 3.916960438699569e-05
+   },
+   "cited": {
+    "rank": 1102,
+    "weight": 0.00011164831064799832
+   }
+  },
+  "mult_8": {
+   "size": 12,
+   "present": true,
+   "n_seqs": 3,
+   "per_sequence": {
+    "rank": 5119,
+    "weight": 1.6503102583285658e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 5119,
+    "weight": 1.7855667435292206e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 2267,
+    "weight": 3.916960438699569e-05
+   },
+   "cited": {
+    "rank": 1371,
+    "weight": 9.327580383250492e-05
+   }
+  },
+  "mult_9": {
+   "size": 11,
+   "present": true,
+   "n_seqs": 8,
+   "per_sequence": {
+    "rank": 1939,
+    "weight": 4.400827355542842e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 1939,
+    "weight": 2.8300563310286048e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 1501,
+    "weight": 5.8754406580493536e-05
+   },
+   "cited": {
+    "rank": 786,
+    "weight": 0.00014980659403402306
+   }
+  },
+  "mult_10": {
+   "size": 10,
+   "present": true,
+   "n_seqs": 18,
+   "per_sequence": {
+    "rank": 810,
+    "weight": 9.901861549971395e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 810,
+    "weight": 3.792479048463821e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 809,
+    "weight": 9.792401096748923e-05
+   },
+   "cited": {
+    "rank": 336,
+    "weight": 0.0003151591553734636
+   }
+  },
+  "mult_11": {
+   "size": 9,
+   "present": true,
+   "n_seqs": 45,
+   "per_sequence": {
+    "rank": 281,
+    "weight": 0.00024754653874928484
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 281,
+    "weight": 4.931344267279306e-05
+   },
+   "early_A": {
+    "rank": 284,
+    "weight": 0.00033112582781456954
+   },
+   "keyword": {
+    "rank": 229,
+    "weight": 0.00027418723070896984
+   },
+   "cited": {
+    "rank": 233,
+    "weight": 0.0004084349592059685
+   }
+  },
+  "mult_12": {
+   "size": 8,
+   "present": true,
+   "n_seqs": 8,
+   "per_sequence": {
+    "rank": 1939,
+    "weight": 4.400827355542842e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 1939,
+    "weight": 2.8300563310286048e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 4635,
+    "weight": 1.9584802193497844e-05
+   },
+   "cited": {
+    "rank": 1801,
+    "weight": 7.349002726197358e-05
+   }
+  },
+  "pow_2": {
+   "size": 7,
+   "present": true,
+   "n_seqs": 174,
+   "per_sequence": {
+    "rank": 51,
+    "weight": 0.0009571799498305681
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 51,
+    "weight": 6.652317380151597e-05
+   },
+   "early_A": {
+    "rank": 28,
+    "weight": 0.0016556291390728477
+   },
+   "keyword": {
+    "rank": 25,
+    "weight": 0.0018018018018018018
+   },
+   "cited": {
+    "rank": 3,
+    "weight": 0.007001338366458021
+   }
+  },
+  "pow_3": {
+   "size": 5,
+   "present": true,
+   "n_seqs": 33,
+   "per_sequence": {
+    "rank": 415,
+    "weight": 0.00018153412841614224
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 415,
+    "weight": 4.5420022291386424e-05
+   },
+   "early_A": {
+    "rank": 284,
+    "weight": 0.00033112582781456954
+   },
+   "keyword": {
+    "rank": 229,
+    "weight": 0.00027418723070896984
+   },
+   "cited": {
+    "rank": 40,
+    "weight": 0.0014909995915650409
+   }
+  },
+  "pow_4": {
+   "size": 4,
+   "present": true,
+   "n_seqs": 41,
+   "per_sequence": {
+    "rank": 321,
+    "weight": 0.00022554240197157066
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 321,
+    "weight": 4.814171330333475e-05
+   },
+   "early_A": {
+    "rank": 284,
+    "weight": 0.00033112582781456954
+   },
+   "keyword": {
+    "rank": 140,
+    "weight": 0.0003916960438699569
+   },
+   "cited": {
+    "rank": 84,
+    "weight": 0.0008776405178785691
+   }
+  },
+  "pow_5": {
+   "size": 3,
+   "present": true,
+   "n_seqs": 155,
+   "per_sequence": {
+    "rank": 62,
+    "weight": 0.0008526603001364257
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 62,
+    "weight": 6.504285957617211e-05
+   },
+   "early_A": {
+    "rank": 116,
+    "weight": 0.0006622516556291391
+   },
+   "keyword": {
+    "rank": 43,
+    "weight": 0.0009988249118683902
+   },
+   "cited": {
+    "rank": 55,
+    "weight": 0.001182906784966767
+   }
+  },
+  "pow_6": {
+   "size": 3,
+   "present": true,
+   "n_seqs": 102,
+   "per_sequence": {
+    "rank": 100,
+    "weight": 0.0005611054878317123
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 100,
+    "weight": 5.969596485964478e-05
+   },
+   "early_A": {
+    "rank": 84,
+    "weight": 0.0008278145695364238
+   },
+   "keyword": {
+    "rank": 71,
+    "weight": 0.0006658832745789268
+   },
+   "cited": {
+    "rank": 92,
+    "weight": 0.000818283188166975
+   }
+  },
+  "pow_7": {
+   "size": 3,
+   "present": true,
+   "n_seqs": 66,
+   "per_sequence": {
+    "rank": 176,
+    "weight": 0.00036306825683228447
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 176,
+    "weight": 5.4157035608817446e-05
+   },
+   "early_A": {
+    "rank": 168,
+    "weight": 0.0004966887417218543
+   },
+   "keyword": {
+    "rank": 229,
+    "weight": 0.00027418723070896984
+   },
+   "cited": {
+    "rank": 171,
+    "weight": 0.0005271496186291566
+   }
+  },
+  "pow_8": {
+   "size": 3,
+   "present": true,
+   "n_seqs": 52,
+   "per_sequence": {
+    "rank": 231,
+    "weight": 0.00028605377811028474
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 231,
+    "weight": 5.113792136624412e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 213,
+    "weight": 0.0002937720329024677
+   },
+   "cited": {
+    "rank": 275,
+    "weight": 0.000363210327044754
+   }
+  },
+  "pow_9": {
+   "size": 3,
+   "present": true,
+   "n_seqs": 40,
+   "per_sequence": {
+    "rank": 330,
+    "weight": 0.0002200413677771421
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 330,
+    "weight": 4.78313334308718e-05
+   },
+   "early_A": {
+    "rank": 284,
+    "weight": 0.00033112582781456954
+   },
+   "keyword": {
+    "rank": 255,
+    "weight": 0.000254602428515472
+   },
+   "cited": {
+    "rank": 340,
+    "weight": 0.0003123326158633877
+   }
+  },
+  "pow_10": {
+   "size": 3,
+   "present": true,
+   "n_seqs": 182,
+   "per_sequence": {
+    "rank": 47,
+    "weight": 0.0010011882233859966
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 47,
+    "weight": 6.709891842793964e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 23,
+    "weight": 0.0018801410105757932
+   },
+   "cited": {
+    "rank": 42,
+    "weight": 0.0014344688013635226
+   }
+  },
+  "ends_0": {
+   "size": 10,
+   "present": true,
+   "n_seqs": 18,
+   "per_sequence": {
+    "rank": 810,
+    "weight": 9.901861549971395e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 810,
+    "weight": 3.792479048463821e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 809,
+    "weight": 9.792401096748923e-05
+   },
+   "cited": {
+    "rank": 336,
+    "weight": 0.0003151591553734636
+   }
+  },
+  "ends_1": {
+   "size": 10,
+   "present": true,
+   "n_seqs": 2,
+   "per_sequence": {
+    "rank": 7371,
+    "weight": 1.1002068388857105e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 7371,
+    "weight": 1.4150281655143024e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 2267,
+    "weight": 3.916960438699569e-05
+   },
+   "cited": {
+    "rank": 1301,
+    "weight": 9.751561309761878e-05
+   }
+  },
+  "ends_2": {
+   "size": 10,
+   "present": true,
+   "n_seqs": 3,
+   "per_sequence": {
+    "rank": 5119,
+    "weight": 1.6503102583285658e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 5119,
+    "weight": 1.7855667435292206e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 2267,
+    "weight": 3.916960438699569e-05
+   },
+   "cited": {
+    "rank": 3155,
+    "weight": 4.522463216121451e-05
+   }
+  },
+  "ends_3": {
+   "size": 10,
+   "present": true,
+   "n_seqs": 2,
+   "per_sequence": {
+    "rank": 7371,
+    "weight": 1.1002068388857105e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 7371,
+    "weight": 1.4150281655143024e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 2267,
+    "weight": 3.916960438699569e-05
+   },
+   "cited": {
+    "rank": 4303,
+    "weight": 3.391847412091088e-05
+   }
+  },
+  "ends_4": {
+   "size": 10,
+   "present": true,
+   "n_seqs": 2,
+   "per_sequence": {
+    "rank": 7371,
+    "weight": 1.1002068388857105e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 7371,
+    "weight": 1.4150281655143024e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 2267,
+    "weight": 3.916960438699569e-05
+   },
+   "cited": {
+    "rank": 6246,
+    "weight": 2.4025585835645207e-05
+   }
+  },
+  "ends_5": {
+   "size": 10,
+   "present": true,
+   "n_seqs": 3,
+   "per_sequence": {
+    "rank": 5119,
+    "weight": 1.6503102583285658e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 5119,
+    "weight": 1.7855667435292206e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 1501,
+    "weight": 5.8754406580493536e-05
+   },
+   "cited": {
+    "rank": 1426,
+    "weight": 8.903599456739107e-05
+   }
+  },
+  "ends_6": {
+   "size": 10,
+   "present": true,
+   "n_seqs": 2,
+   "per_sequence": {
+    "rank": 7371,
+    "weight": 1.1002068388857105e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 7371,
+    "weight": 1.4150281655143024e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 2267,
+    "weight": 3.916960438699569e-05
+   },
+   "cited": {
+    "rank": 3947,
+    "weight": 3.674501363098679e-05
+   }
+  },
+  "ends_7": {
+   "size": 10,
+   "present": true,
+   "n_seqs": 2,
+   "per_sequence": {
+    "rank": 7371,
+    "weight": 1.1002068388857105e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 7371,
+    "weight": 1.4150281655143024e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 2267,
+    "weight": 3.916960438699569e-05
+   },
+   "cited": {
+    "rank": 5862,
+    "weight": 2.543885559068316e-05
+   }
+  },
+  "ends_8": {
+   "size": 10,
+   "present": true,
+   "n_seqs": 2,
+   "per_sequence": {
+    "rank": 7371,
+    "weight": 1.1002068388857105e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 7371,
+    "weight": 1.4150281655143024e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 2267,
+    "weight": 3.916960438699569e-05
+   },
+   "cited": {
+    "rank": 7696,
+    "weight": 1.9785776570531348e-05
+   }
+  },
+  "ends_9": {
+   "size": 10,
+   "present": true,
+   "n_seqs": 2,
+   "per_sequence": {
+    "rank": 7371,
+    "weight": 1.1002068388857105e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 7371,
+    "weight": 1.4150281655143024e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 2267,
+    "weight": 3.916960438699569e-05
+   },
+   "cited": {
+    "rank": 3268,
+    "weight": 4.381136240617655e-05
+   }
+  },
+  "pow_2_no1": {
+   "size": 6,
+   "present": true,
+   "n_seqs": 15,
+   "per_sequence": {
+    "rank": 1005,
+    "weight": 8.251551291642829e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 1005,
+    "weight": 3.571133487058441e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 809,
+    "weight": 9.792401096748923e-05
+   },
+   "cited": {
+    "rank": 2941,
+    "weight": 4.8051171671290415e-05
+   }
+  },
+  "pow_3_no1": {
+   "size": 4,
+   "present": true,
+   "n_seqs": 2,
+   "per_sequence": {
+    "rank": 7371,
+    "weight": 1.1002068388857105e-05
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 7371,
+    "weight": 1.4150281655143024e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 2267,
+    "weight": 3.916960438699569e-05
+   },
+   "cited": {
+    "rank": 46532,
+    "weight": 1.4132697550379534e-06
+   }
+  },
+  "pow_4_no1": {
+   "size": 3,
+   "present": true,
+   "n_seqs": 22,
+   "per_sequence": {
+    "rank": 656,
+    "weight": 0.00012102275227742816
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 656,
+    "weight": 4.0385608955146956e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 4635,
+    "weight": 1.9584802193497844e-05
+   },
+   "cited": {
+    "rank": 6246,
+    "weight": 2.4025585835645207e-05
+   }
+  },
+  "pow_5_no1": {
+   "size": 2,
+   "present": true,
+   "n_seqs": 79,
+   "per_sequence": {
+    "rank": 136,
+    "weight": 0.00043458170135985563
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 136,
+    "weight": 5.644112280606958e-05
+   },
+   "early_A": {
+    "rank": 616,
+    "weight": 0.00016556291390728477
+   },
+   "keyword": {
+    "rank": 159,
+    "weight": 0.00035252643948296123
+   },
+   "cited": {
+    "rank": 602,
+    "weight": 0.0001879648774200478
+   }
+  },
+  "pow_6_no1": {
+   "size": 2,
+   "present": true,
+   "n_seqs": 120,
+   "per_sequence": {
+    "rank": 79,
+    "weight": 0.0006601241033314263
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 79,
+    "weight": 6.17704604975222e-05
+   },
+   "early_A": {
+    "rank": 284,
+    "weight": 0.00033112582781456954
+   },
+   "keyword": {
+    "rank": 81,
+    "weight": 0.0005875440658049354
+   },
+   "cited": {
+    "rank": 255,
+    "weight": 0.0003815828338602474
+   }
+  },
+  "pow_7_no1": {
+   "size": 2,
+   "present": true,
+   "n_seqs": 71,
+   "per_sequence": {
+    "rank": 158,
+    "weight": 0.0003905734278044272
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 158,
+    "weight": 5.508406446322435e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 392,
+    "weight": 0.00017626321974148062
+   },
+   "cited": {
+    "rank": 1990,
+    "weight": 6.783694824182177e-05
+   }
+  },
+  "pow_8_no1": {
+   "size": 2,
+   "present": true,
+   "n_seqs": 102,
+   "per_sequence": {
+    "rank": 100,
+    "weight": 0.0005611054878317123
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 100,
+    "weight": 5.969596485964478e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 229,
+    "weight": 0.00027418723070896984
+   },
+   "cited": {
+    "rank": 797,
+    "weight": 0.0001483933242789851
+   }
+  },
+  "pow_9_no1": {
+   "size": 2,
+   "present": true,
+   "n_seqs": 121,
+   "per_sequence": {
+    "rank": 77,
+    "weight": 0.0006656251375258548
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 77,
+    "weight": 6.187647049044271e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 255,
+    "weight": 0.000254602428515472
+   },
+   "cited": {
+    "rank": 427,
+    "weight": 0.0002572150954169075
+   }
+  },
+  "pow_10_no1": {
+   "size": 2,
+   "present": true,
+   "n_seqs": 100,
+   "per_sequence": {
+    "rank": 103,
+    "weight": 0.0005501034194428553
+   },
+   "per_set": {
+    "rank": 1,
+    "weight": 1.0612556777178759e-05
+   },
+   "log_count": {
+    "rank": 103,
+    "weight": 5.9443404974929927e-05
+   },
+   "early_A": {
+    "rank": null,
+    "weight": 0.0
+   },
+   "keyword": {
+    "rank": 133,
+    "weight": 0.00041128084606345473
+   },
+   "cited": {
+    "rank": 370,
+    "weight": 0.0002925468392928563
+   }
+  }
+ },
+ "total_classic_mass": {
+  "per_sequence": 0.006249174844870835,
+  "per_set": 0.0003608269304240778,
+  "log_count": 0.0011591939749014957,
+  "early_A": 0.008112582781456953,
+  "keyword": 0.009263611437524482,
+  "cited": 0.040840669381086776
+ },
+ "tops": {
+  "per_sequence": [
+   {
+    "set": "1,11",
+    "w": 0.0046923821678475554,
+    "name": "Unary representation of natural numbers."
+   },
+   {
+    "set": "1,10",
+    "w": 0.004400827355542842,
+    "name": "Exponential generating function: (1+3*x)/(1-2*x)^("
+   },
+   {
+    "set": "1,12",
+    "w": 0.003999251859349557,
+    "name": "Number of permutations of [n] in which the longest"
+   },
+   {
+    "set": "1,8",
+    "w": 0.0037462042864058443,
+    "name": "Generalized Euler numbers c(3,n)."
+   },
+   {
+    "set": "1,9",
+    "w": 0.00372420014962813,
+    "name": "Number of two-element generating sets in the symme"
+   },
+   {
+    "set": "1,2,6,24",
+    "w": 0.0032126039695462745,
+    "name": "Factorial numbers: n! = 1*2*3*4*...*n (order of sy"
+   },
+   {
+    "set": "1,16",
+    "w": 0.0031905998327685604,
+    "name": "Card matching: Coefficients B[n,3] of t^3 in the r"
+   },
+   {
+    "set": "1,15",
+    "w": 0.002899045020463847,
+    "name": "Stirling numbers of the second kind, S(n,5)."
+   },
+   {
+    "set": "1,13",
+    "w": 0.002899045020463847,
+    "name": "a(n) = 13*binomial(2n,n-6)/(n+7)."
+   },
+   {
+    "set": "1,6",
+    "w": 0.002877040883686133,
+    "name": "Number of 1-factorizations of complete graph K_{2n"
+   },
+   {
+    "set": "1,7",
+    "w": 0.002866038815297276,
+    "name": "Number of nonisomorphic and nonantiisomorphic grou"
+   },
+   {
+    "set": "1,20",
+    "w": 0.0024314571139374204,
+    "name": "Number of ways of writing n as a sum of 10 squares"
+   },
+   {
+    "set": "1,5",
+    "w": 0.002359943669409849,
+    "name": "Multiples of Euler numbers."
+   },
+   {
+    "set": "1,14",
+    "w": 0.002332438498437706,
+    "name": "Powers of 14: a(n) = 14^n."
+   },
+   {
+    "set": "1,17",
+    "w": 0.002321436430048849,
+    "name": "Powers of 17: a(n) = 17^n."
+   }
+  ],
+  "per_set": [
+   {
+    "set": "1,11",
+    "w": 1.0612556777178759e-05,
+    "name": "Unary representation of natural numbers."
+   },
+   {
+    "set": "1,10",
+    "w": 1.0612556777178759e-05,
+    "name": "Exponential generating function: (1+3*x)/(1-2*x)^("
+   },
+   {
+    "set": "1,12",
+    "w": 1.0612556777178759e-05,
+    "name": "Number of permutations of [n] in which the longest"
+   },
+   {
+    "set": "1,8",
+    "w": 1.0612556777178759e-05,
+    "name": "Generalized Euler numbers c(3,n)."
+   },
+   {
+    "set": "1,9",
+    "w": 1.0612556777178759e-05,
+    "name": "Number of two-element generating sets in the symme"
+   },
+   {
+    "set": "1,2,6,24",
+    "w": 1.0612556777178759e-05,
+    "name": "Factorial numbers: n! = 1*2*3*4*...*n (order of sy"
+   },
+   {
+    "set": "1,16",
+    "w": 1.0612556777178759e-05,
+    "name": "Card matching: Coefficients B[n,3] of t^3 in the r"
+   },
+   {
+    "set": "1,15",
+    "w": 1.0612556777178759e-05,
+    "name": "Stirling numbers of the second kind, S(n,5)."
+   },
+   {
+    "set": "1,13",
+    "w": 1.0612556777178759e-05,
+    "name": "a(n) = 13*binomial(2n,n-6)/(n+7)."
+   },
+   {
+    "set": "1,6",
+    "w": 1.0612556777178759e-05,
+    "name": "Number of 1-factorizations of complete graph K_{2n"
+   },
+   {
+    "set": "1,7",
+    "w": 1.0612556777178759e-05,
+    "name": "Number of nonisomorphic and nonantiisomorphic grou"
+   },
+   {
+    "set": "1,20",
+    "w": 1.0612556777178759e-05,
+    "name": "Number of ways of writing n as a sum of 10 squares"
+   },
+   {
+    "set": "1,5",
+    "w": 1.0612556777178759e-05,
+    "name": "Multiples of Euler numbers."
+   },
+   {
+    "set": "1,14",
+    "w": 1.0612556777178759e-05,
+    "name": "Powers of 14: a(n) = 14^n."
+   },
+   {
+    "set": "1,17",
+    "w": 1.0612556777178759e-05,
+    "name": "Powers of 17: a(n) = 17^n."
+   }
+  ],
+  "log_count": [
+   {
+    "set": "1,11",
+    "w": 8.694006842098835e-05,
+    "name": "Unary representation of natural numbers."
+   },
+   {
+    "set": "1,10",
+    "w": 8.611483458175594e-05,
+    "name": "Exponential generating function: (1+3*x)/(1-2*x)^("
+   },
+   {
+    "set": "1,12",
+    "w": 8.488400956922082e-05,
+    "name": "Number of permutations of [n] in which the longest"
+   },
+   {
+    "set": "1,8",
+    "w": 8.404330483011706e-05,
+    "name": "Generalized Euler numbers c(3,n)."
+   },
+   {
+    "set": "1,9",
+    "w": 8.396753907382005e-05,
+    "name": "Number of two-element generating sets in the symme"
+   },
+   {
+    "set": "1,2,6,24",
+    "w": 8.20672617315081e-05,
+    "name": "Factorial numbers: n! = 1*2*3*4*...*n (order of sy"
+   },
+   {
+    "set": "1,16",
+    "w": 8.197888991704813e-05,
+    "name": "Card matching: Coefficients B[n,3] of t^3 in the r"
+   },
+   {
+    "set": "1,15",
+    "w": 8.074684677448853e-05,
+    "name": "Stirling numbers of the second kind, S(n,5)."
+   },
+   {
+    "set": "1,13",
+    "w": 8.074684677448853e-05,
+    "name": "a(n) = 13*binomial(2n,n-6)/(n+7)."
+   },
+   {
+    "set": "1,6",
+    "w": 8.064889845888591e-05,
+    "name": "Number of 1-factorizations of complete graph K_{2n"
+   },
+   {
+    "set": "1,7",
+    "w": 8.059964355591606e-05,
+    "name": "Number of nonisomorphic and nonantiisomorphic grou"
+   },
+   {
+    "set": "1,20",
+    "w": 7.84860404537606e-05,
+    "name": "Number of ways of writing n as a sum of 10 squares"
+   },
+   {
+    "set": "1,5",
+    "w": 7.810241109103532e-05,
+    "name": "Multiples of Euler numbers."
+   },
+   {
+    "set": "1,14",
+    "w": 7.795176444471067e-05,
+    "name": "Powers of 14: a(n) = 14^n."
+   },
+   {
+    "set": "1,17",
+    "w": 7.78910089479548e-05,
+    "name": "Powers of 17: a(n) = 17^n."
+   }
+  ],
+  "early_A": [
+   {
+    "set": "1,12",
+    "w": 0.006291390728476821,
+    "name": "Number of permutations of [n] in which the longest"
+   },
+   {
+    "set": "1,20",
+    "w": 0.003973509933774834,
+    "name": "Number of ways of writing n as a sum of 10 squares"
+   },
+   {
+    "set": "1,24",
+    "w": 0.003973509933774834,
+    "name": "Number of ways of writing n as a sum of 12 squares"
+   },
+   {
+    "set": "1,6",
+    "w": 0.00347682119205298,
+    "name": "Number of 1-factorizations of complete graph K_{2n"
+   },
+   {
+    "set": "1,14",
+    "w": 0.00347682119205298,
+    "name": "Powers of 14: a(n) = 14^n."
+   },
+   {
+    "set": "1,16",
+    "w": 0.0033112582781456954,
+    "name": "Card matching: Coefficients B[n,3] of t^3 in the r"
+   },
+   {
+    "set": "1,11",
+    "w": 0.0031456953642384107,
+    "name": "Unary representation of natural numbers."
+   },
+   {
+    "set": "1,15",
+    "w": 0.002814569536423841,
+    "name": "Stirling numbers of the second kind, S(n,5)."
+   },
+   {
+    "set": "1,30",
+    "w": 0.002814569536423841,
+    "name": "Number of Steiner triple systems (STS's) on 6n+1 o"
+   },
+   {
+    "set": "1,3,19",
+    "w": 0.002814569536423841,
+    "name": "Coefficients of a Bessel function (reciprocal of J"
+   },
+   {
+    "set": "1,2,12",
+    "w": 0.0026490066225165563,
+    "name": "Superfactorials: product of first n factorials."
+   },
+   {
+    "set": "1,10",
+    "w": 0.0024834437086092716,
+    "name": "Exponential generating function: (1+3*x)/(1-2*x)^("
+   },
+   {
+    "set": "1,21",
+    "w": 0.0024834437086092716,
+    "name": "Concatenation of numbers from n down to 1."
+   },
+   {
+    "set": "1,8",
+    "w": 0.002317880794701987,
+    "name": "Generalized Euler numbers c(3,n)."
+   },
+   {
+    "set": "2,12",
+    "w": 0.002317880794701987,
+    "name": "Number of switching networks with S(n,2) acting on"
+   }
+  ],
+  "keyword": [
+   {
+    "set": "1,11",
+    "w": 0.0076576576576576575,
+    "name": "Unary representation of natural numbers."
+   },
+   {
+    "set": "1,10",
+    "w": 0.005875440658049354,
+    "name": "Exponential generating function: (1+3*x)/(1-2*x)^("
+   },
+   {
+    "set": "1,12",
+    "w": 0.004719937328632981,
+    "name": "Number of permutations of [n] in which the longest"
+   },
+   {
+    "set": "1,16",
+    "w": 0.003936545240893067,
+    "name": "Card matching: Coefficients B[n,3] of t^3 in the r"
+   },
+   {
+    "set": "1,20",
+    "w": 0.0035056795926361145,
+    "name": "Number of ways of writing n as a sum of 10 squares"
+   },
+   {
+    "set": "1,15",
+    "w": 0.003466509988249119,
+    "name": "Stirling numbers of the second kind, S(n,5)."
+   },
+   {
+    "set": "1,18",
+    "w": 0.003349001175088132,
+    "name": "Powers of 18: a(n) = 18^n."
+   },
+   {
+    "set": "1,13",
+    "w": 0.0033098315707011357,
+    "name": "a(n) = 13*binomial(2n,n-6)/(n+7)."
+   },
+   {
+    "set": "1,21",
+    "w": 0.003290246768507638,
+    "name": "Concatenation of numbers from n down to 1."
+   },
+   {
+    "set": "1,24",
+    "w": 0.002918135526831179,
+    "name": "Number of ways of writing n as a sum of 12 squares"
+   },
+   {
+    "set": "1,14",
+    "w": 0.002898550724637681,
+    "name": "Powers of 14: a(n) = 14^n."
+   },
+   {
+    "set": "1,9",
+    "w": 0.0028789659224441834,
+    "name": "Number of two-element generating sets in the symme"
+   },
+   {
+    "set": "1,17",
+    "w": 0.002781041911476694,
+    "name": "Powers of 17: a(n) = 17^n."
+   },
+   {
+    "set": "1,8",
+    "w": 0.0025656090873482176,
+    "name": "Generalized Euler numbers c(3,n)."
+   },
+   {
+    "set": "1,19",
+    "w": 0.0024676850763807284,
+    "name": "Powers of 19: a(n) = 19^n."
+   }
+  ],
+  "cited": [
+   {
+    "set": "2,3,5,7,11,13,17,19,23,29,...(n=25)",
+    "w": 0.014935434771241091,
+    "name": "The prime numbers."
+   },
+   {
+    "set": "1,2,3,5,8,13,21,34,55,89",
+    "w": 0.007491742971456191,
+    "name": "Dying rabbits: a(0) = 1; for 1 <= n <= 12, a(n) = "
+   },
+   {
+    "set": "1,2,4,8,16,32,64",
+    "w": 0.007001338366458021,
+    "name": "Powers of 2: a(n) = 2^n."
+   },
+   {
+    "set": "1,3,6,10,15,21,28,36,45,55,...(n=13)",
+    "w": 0.006245239047512716,
+    "name": "Triangular numbers: a(n) = binomial(n+1,2) = n*(n+"
+   },
+   {
+    "set": "1,2,6,24",
+    "w": 0.005790166186390495,
+    "name": "Factorial numbers: n! = 1*2*3*4*...*n (order of sy"
+   },
+   {
+    "set": "1,11",
+    "w": 0.005599374769460371,
+    "name": "Unary representation of natural numbers."
+   },
+   {
+    "set": "1,2,5,14,42",
+    "w": 0.0051075568947071635,
+    "name": "Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n"
+   },
+   {
+    "set": "1,2,3,5,7,11,15,22,30,42,...(n=12)",
+    "w": 0.004943617603122761,
+    "name": "a(n) is the number of partitions of n (the partiti"
+   },
+   {
+    "set": "1,4,9,16,25,36,49,64,81,100",
+    "w": 0.004697708665746157,
+    "name": "The squares: a(n) = n^2."
+   },
+   {
+    "set": "1,2,6,30",
+    "w": 0.003364995286745367,
+    "name": "From a continued fraction."
+   },
+   {
+    "set": "1,10",
+    "w": 0.00332825027311438,
+    "name": "Exponential generating function: (1+3*x)/(1-2*x)^("
+   },
+   {
+    "set": "1,12",
+    "w": 0.0031770304093253193,
+    "name": "Number of permutations of [n] in which the longest"
+   },
+   {
+    "set": "1,8",
+    "w": 0.0031063669215734215,
+    "name": "Generalized Euler numbers c(3,n)."
+   },
+   {
+    "set": "1,2,3,5,6,7,10,11,13,14,...(n=61)",
+    "w": 0.0030046114992106888,
+    "name": "Squarefree numbers: numbers that are not divisible"
+   },
+   {
+    "set": "1,9",
+    "w": 0.0029890655319052715,
+    "name": "Number of two-element generating sets in the symme"
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "prep": false,
+ "enc": "token",
+ "frac": 0.01,
+ "steps": 100000,
+ "batch": 2048,
+ "lr": 0.001,
+ "seed": 0,
+ "max_minutes": 55,
+ "name": "token_f0.01_s0",
+ "n_params": 1017572,
+ "n_train_sets": 814,
+ "host": "bos14-node-104.bos14.internal"
+}
