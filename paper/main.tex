@@ -60,15 +60,17 @@
 \maketitle
 
 \begin{abstract}
-  Bayesian models of the number game fit people's generalizations well, but with the prior and the list of candidate concepts left free, some Bayesian learner can reproduce the answers to any one example set, so a good fit says little about whether a learner computes a posterior.
-  Bayes does constrain how answers to different example sets relate under one shared prior.
-  I derive two such constraints, which hold for any prior over any list as long as the examples count only through which concepts contain them, and apply them to a large language model (Claude Haiku~5.5) whose answers resemble people's.
-  Haiku shows a size principle but fails both constraints in a structured way.
-  Shown 5, it names ``odd numbers'' over ``primes'' 31 times to 7, and shown 89 it names primes 45 times to 4, although both numbers are in both sets.
-  I propose a cue-then-weigh account that explains this, in which the examples also affect which concepts are considered, while the membership rule and the size principle of the standard model stay in place.
-  Telling Haiku that the examples were drawn at random removes only about 40\% of the violation.
-  People pass the same exchange-rate test, which would catch a violation as large as Haiku's in a single learner with data as sparse as theirs.
-  Similar answers can therefore come from different computations, which a correlation with people's answers would not reveal.
+  Bayesian models of the number game fit people's generalizations well.
+  But with the prior and the list of candidate concepts left free, some Bayesian learner can reproduce the answers to any one example set, so a good fit says little about whether a learner computes a posterior.
+  What Bayes does constrain is how answers to different example sets relate under one shared prior.
+  I derive two such constraints, the rule-odds test and the exchange-rate test, which hold for any prior over any list of concepts as long as examples count only through which concepts contain them.
+  I apply them to a large language model (Claude Haiku~5.5) whose answers correlate with people's and show a size principle.
+  Haiku fails both tests.
+  Shown 5, it names ``odd numbers'' over ``primes'' 31 times to 7, but shown 89 it names primes 45 times to 4, although both numbers are in both sets.
+  People pass the exchange-rate test, even though it would catch a violation as large as Haiku's in data as sparse as theirs.
+  So similar answers can come from different computations, which a correlation with people's answers would not reveal.
+  I propose that in Haiku the examples also affect which concepts are considered, while the size principle stays in place.
+  Telling Haiku that the examples were drawn at random removes only about 40\% of the violation, so it most likely comes from what the examples bring to mind rather than from a belief about how they were chosen.
 
   \textbf{Keywords:} number game; Bayesian concept learning; size principle; hypothesis generation; large language models \end{abstract}
 
