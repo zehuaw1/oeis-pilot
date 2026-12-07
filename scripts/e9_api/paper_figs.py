@@ -1,4 +1,4 @@
-"""Figures for the course write-up (paper/). Fig 1: Haiku vs Bayes; Fig 2: sampling manipulation."""
+"""SUPERSEDED by paper/figures/make_figs.py (data exported by export_fig_data.py). Kept for reference; it overwrites paper/fig1, fig2.
 import json, sys
 from pathlib import Path
 import numpy as np

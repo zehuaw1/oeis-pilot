@@ -1,609 +1,513 @@
-% !TeX program = pdflatex
-\documentclass[11pt,a4paper]{article}
+%
+% Annual Cognitive Science Conference
+% Sample LaTeX Paper -- Proceedings Format
+%
 
-\title{Examples Choose Their Hypotheses}
-\author{Zehua Wang}
-\newcommand{\coursename}{9.66 Final Project}
+% Original : Ashwin Ram (ashwin@cc.gatech.edu)       04/01/1994
+% Modified : Johanna Moore (jmoore@cs.pitt.edu)      03/17/1995
+% Modified : David Noelle (noelle@ucsd.edu)          03/15/1996
+% Modified : Pat Langley (langley@cs.stanford.edu)   01/26/1997
+% Latex2e corrections by Ramin Charles Nakisa        01/28/1997
+% Modified : Tina Eliassi-Rad (eliassi@cs.wisc.edu)  01/31/1998
+% Modified : Trisha Yannuzzi (trisha@ircs.upenn.edu) 12/28/1999 (in process)
+% Modified : Mary Ellen Foster (M.E.Foster@ed.ac.uk) 12/11/2000
+% Modified : Ken Forbus                              01/23/2004
+% Modified : Eli M. Silk (esilk@pitt.edu)            05/24/2005
+% Modified : Niels Taatgen (taatgen@cmu.edu)         10/24/2006
+% Modified : David Noelle (dnoelle@ucmerced.edu)     11/19/2014
+% Modified : Roger Levy (rplevy@mit.edu)     12/31/2018
 
-% Typography
-\usepackage[T1]{fontenc}
-\usepackage{amsmath,amsthm}
-\usepackage[p,lf,scaled=1.04]{cochineal}
-\usepackage[cochineal,vvarbb,cmintegrals]{newtxmath}
-\usepackage[varqu,varl,scaled=0.94]{zi4}
-\usepackage{mathtools}
-\usepackage[stretch=10,shrink=10,letterspace=50]{microtype}
-\usepackage{tikz}
 
-% Page layout
-\usepackage{geometry}
-\geometry{textwidth=145mm,hcentering,top=13mm,bottom=13mm,
-  headheight=14pt,headsep=8mm,footskip=11mm}
-\linespread{1.03}
-\setlength{\parindent}{1.5em}
-\setlength{\parskip}{0pt plus 1pt}
-\setlength{\emergencystretch}{3em}
-\frenchspacing
-\raggedbottom
-\clubpenalty=10000
-\widowpenalty=10000
-\displaywidowpenalty=10000
 
-\usepackage{xcolor}
-\colorlet{cwInk}{black}
-\definecolor{cwMuted}{HTML}{555555}
-\definecolor{cwWash}{HTML}{F6F6F6}
+%% Change "letterpaper" in the following line to "a4paper" if you must.
 
-% Lists: labels start at the text margin; every level shares one indent
-\usepackage[shortlabels]{enumitem}
-\setlist{topsep=6pt plus 2pt,itemsep=6pt plus 2pt,parsep=0pt,
-  listparindent=\parindent}
-\setlist[enumerate]{labelindent=0pt,labelwidth=1.6em,labelsep=0.5em,
-  leftmargin=!,align=right}
-\setlist[enumerate,1]{label=(\alph*),ref=\alph*}
-\setlist[enumerate,2]{label=(\roman*),ref=\roman*}
-\setlist[itemize]{label=\textbullet,leftmargin=1.4em,
-  topsep=3pt plus 1pt,itemsep=1pt plus 1pt}
-\setlist[2]{topsep=3pt plus 1pt,itemsep=1pt plus 1pt}
-\setlist[itemize,2]{label=\textendash}
+\documentclass[10pt,letterpaper]{article}
 
-\usepackage{graphicx,float,booktabs,tabularx}
-\usepackage{pdfpages}
-\usepackage{caption,subcaption}
-\captionsetup{font=small,labelfont=bf,labelsep=period,
-  justification=raggedright,singlelinecheck=true,skip=6pt}
-\captionsetup*[sub]{font=small,labelfont=normalfont}
-\renewcommand{\arraystretch}{1.12}
+\usepackage{cogsci}
 
-% Headings: bold, flush left, more space above than below
-\usepackage{titlesec}
-\titleformat{\section}{\fontsize{14}{17}\selectfont\scshape\lsstyle\raggedright}{\thesection}{0.75em}{}
-\titleformat{\subsection}{\fontsize{12}{14.5}\selectfont\scshape\lsstyle\raggedright}{\thesubsection}{0.75em}{}
-\titleformat{\subsubsection}{\normalsize\itshape\raggedright}{\thesubsubsection}{0.8em}{}
-\titleformat{\paragraph}[runin]{\normalsize\bfseries}{}{0pt}{}
-\titlespacing*{\section}{0pt}{22pt plus 4pt minus 2pt}{8pt plus 1pt}
-\titlespacing*{\subsection}{0pt}{14pt plus 3pt minus 2pt}{5pt}
-\titlespacing*{\subsubsection}{0pt}{10pt plus 2pt minus 1pt}{3pt}
-\titlespacing*{\paragraph}{0pt}{6pt plus 2pt minus 1pt}{0.7em}
+\cogscifinalcopy % Uncomment this line for the final submission
 
-% Title and page furniture
-\usepackage{fancyhdr}
-\usepackage[hidelinks,unicode]{hyperref}
-\urlstyle{same}
-\makeatletter
-\newcommand{\ifcourse}[1]{\if\relax\detokenize\expandafter{\coursename}\relax\else#1\fi}
-\pagestyle{fancy}
-\fancyhf{}
-\fancyhead[L]{\small\color{cwMuted}\ifcourse{\textsc{\textls{\coursename}}}}
-\fancyhead[R]{\small\color{cwMuted}\textsc{\textls{\@author}}\enspace\textperiodcentered\enspace\textsc{\textls{\@title}}}
-\fancyfoot[C]{\small\thepage}
-\renewcommand{\headrulewidth}{0pt}
-\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}}
-\renewcommand{\maketitle}{%
-  \par\thispagestyle{plain}%
-  \begingroup
-  \setlength{\parskip}{0pt}%
-  \noindent\rule{\textwidth}{3pt}\par
-  \vspace{14pt}%
-  \centering
-  {\fontsize{20}{24}\selectfont\scshape\lsstyle\@title\par}%
-  \vspace{10pt}%
-  {\normalsize\@author\par}%
-  \ifcourse{\vspace{2pt}{\small\itshape\coursename\par}}%
-  \vspace{12pt}%
-  \noindent\rule{\textwidth}{0.6pt}\par
-  \endgroup
-  \par\addvspace{14pt}%
-  \hypersetup{pdftitle={\@title},pdfauthor={\@author},pdfsubject={\coursename}}%
-  \@afterindentfalse\@afterheading
-}
-\makeatother
 
-% Code listings
-\usepackage{listings}
-\lstdefinestyle{coursework}{
-  basicstyle=\small\ttfamily,
-  keywordstyle={},
-  commentstyle=\color{cwMuted},
-  backgroundcolor=\color{cwWash},
-  frame=none,
-  columns=fullflexible,keepspaces=true,
-  showstringspaces=false,upquote=true,
-  breaklines=true,breakatwhitespace=true,breakindent=2em,
-  tabsize=4,numbers=none,
-  xleftmargin=6pt,xrightmargin=6pt,
-  framexleftmargin=6pt,framexrightmargin=6pt,
-  framextopmargin=5pt,framexbottommargin=5pt,
-  aboveskip=0.8em,belowskip=0.8em,
-  captionpos=b
-}
-\lstset{style=coursework}
+\usepackage{pslatex}
+\usepackage{amsmath,graphicx,booktabs,array,url}
+\usepackage[natbibapa]{apacite}
+\usepackage{float} % Roger Levy added this and changed figure/table
+                   % placement to [H] for conformity to Word template,
+                   % though floating tables and figures to top is
+                   % still generally recommended!
 
-% Common mathematical notation
-\newcommand{\numberthis}{\refstepcounter{equation}\tag{\theequation}}
-\newcommand{\ol}[1]{\overline{#1}}
-\newcommand{\R}{\mathbb{R}}
-\newcommand{\N}{\mathbb{N}}
-\newcommand{\E}{\mathbb{E}}
-\DeclareMathOperator{\Var}{Var}
-\DeclareMathOperator{\Cov}{Cov}
-\DeclareMathOperator{\tr}{tr}
-\DeclareMathOperator*{\argmin}{arg\,min}
-\DeclareMathOperator*{\argmax}{arg\,max}
-\DeclarePairedDelimiter{\norm}{\lVert}{\rVert}
-\DeclarePairedDelimiter{\abs}{\lvert}{\rvert}
-\newcommand{\KL}[2]{D_{\mathrm{KL}}\!\left(#1\,\middle\|\,#2\right)}
+%\usepackage[none]{hyphenat} % Sometimes it can be useful to turn off
+%hyphenation for purposes such as spell checking of the resulting
+%PDF.  Uncomment this block to turn off hyphenation.
 
-\usepackage[round,authoryear]{natbib}
+
+%\setlength\titlebox{4.5cm}
+% You can expand the titlebox if you need extra space
+% to show all the authors. Please do not make the titlebox
+% smaller than 4.5cm (the original size).
+%%If you do, we reserve the right to require you to change it back in
+%%the camera-ready version, which could interfere with the timely
+%%appearance of your paper in the Proceedings.
+
+
+\title{Prior-Free Tests of Bayesian Generalization in the Number Game}
+
+\author{{\large \bf Zehua Wang (zehuaw@mit.edu)}}
+
+
 \begin{document}
+
 \maketitle
-\vspace{-10pt}
 
-\begin{center}
-\begin{minipage}{0.9\textwidth}
-\small
-\textbf{Abstract.} The Bayesian model of the number game explains how people generalise a concept from a few
-examples. It combines a prior over a fixed list of candidate concepts with the \emph{size principle}, which
-favours the smallest concept that contains the examples. The model fits people well, but the fit depends on a
-hand-written list of concepts. With a free prior over a free list, almost any behaviour can be fitted, so a good
-fit says little about whether the mechanism is Bayesian. This project derives tests that every Bayesian learner of
-this kind must pass, whatever its prior and whatever its list. It applies them to a learned model whose
-answers resemble people's: a large language model (Claude Haiku~5.5), asked thousands of times per judgment.
-The model has a size principle of human-like strength, yet it fails the any-prior test decisively (inconsistency
-2.7--5.2 times the Bayesian noise level, $p=0.005$). The failure has a clear structure: the example shown
-determines which concepts are considered. Shown 5, the model prefers ``odd numbers'' to ``primes'' 31 to 7; shown 89, it
-prefers primes 45 to 4. Bayes requires these odds to be the same. A targeted manipulation shows that this is
-not a belief that examples are chosen to be typical. Telling the model that examples were drawn uniformly at
-random removes only about 40\% of the violation. Human data show the same kind of violation in the one
-direction where the data are strong enough to test it. The conclusion is that a learner can look Bayesian without
-being Bayesian underneath: the examples help choose the hypotheses that are then compared.
-\end{minipage}
-\end{center}
+\begin{abstract}
+  Bayesian models of the number game fit people's generalizations well, but with the prior and the list of candidate concepts left free, some Bayesian learner can reproduce the answers to any one example set, so a good fit says little about whether a learner computes a posterior.
+  Bayes does constrain how answers to different example sets relate under one shared prior.
+  I derive two such constraints, which hold for any prior over any list as long as the examples count only through which concepts contain them, and apply them to a large language model (Claude Haiku~5.5) whose answers resemble people's.
+  Haiku shows a size principle but fails both constraints in a structured way.
+  Shown 5, it names ``odd numbers'' over ``primes'' 31 times to 7, and shown 89 it names primes 45 times to 4, although both numbers are in both sets.
+  I propose a cue-then-weigh account that explains this, in which the examples also affect which concepts are considered, while the membership rule and the size principle of the standard model stay in place.
+  Telling Haiku that the examples were drawn at random removes only about 40\% of the violation.
+  People pass the same exchange-rate test, which would catch a violation as large as Haiku's in a single learner with data as sparse as theirs.
+  Similar answers can therefore come from different computations, which a correlation with people's answers would not reveal.
 
-\section{Introduction}
+  \textbf{Keywords:} number game; Bayesian concept learning; size principle; hypothesis generation; large language models \end{abstract}
 
-In Tenenbaum's number game, a learner is told that a few numbers, say $16, 8, 2, 64$, belong to a hidden
-concept over $1$--$100$. The learner then judges which other numbers also belong to it
-\citep{tenenbaum2000rules}. People's answers look rule-like for some example sets (powers of two). For others they
-look graded by similarity (numbers near 20 after $16, 23, 19, 20$). A Bayesian model accounts for both kinds of
-answer \citep{tenenbaum2001generalization}. It has a prior over a list of candidate concepts, and it assumes the
-examples were sampled at random from the true concept. That assumption implies the \emph{size principle}: a
-small concept that contains all the examples is a ``suspicious coincidence'' unless it is the true concept, so
-it gains weight with every example. The same account has been applied to word learning
-\citep{xu2007word} and generalisation more broadly \citep{shepard1987toward}.
+\section{Introduction} Suppose you are told that 5 belongs to a hidden set of numbers between 1 and 100.
+``Odd numbers'' is a natural first guess, and ``primes'' a reasonable second one.
+If the example were 89 instead, primes would probably come to mind first.
+The standard Bayesian model of concept learning says this should not happen.
+Both 5 and 89 are odd and both are prime, so either one rules out exactly the same concepts, and a Bayesian learner should prefer odd numbers to primes by the same margin in both cases.
+A model with a free prior can fit the answers to any one example, so in this paper I test how answers to different examples fit together, in a way that does not require knowing what the learner believed beforehand.
 
-\paragraph{Where the explanatory work is done.} This project began by asking where the list of concepts could
-come from. Phase~1 replaced Tenenbaum's hand-written list with a real catalogue of mathematical concepts: about
-94,000 distinct sets from the OEIS \citep{oeis}, restricted to $1$--$100$. On held-out example sets from the
-human data of \citet{bigelow2016large}, the hand-written list with intervals reaches a mean correlation with
-people of $r=0.61$. The OEIS list with the same intervals reaches $0.44$, and the human split-half ceiling is
-about $0.70$. The OEIS contains every concept on Tenenbaum's list. What it adds are thousands of small,
-idiosyncratic sets that happen to contain the examples, and the size principle hands them the posterior. Small
-transformers trained on the OEIS learned to imitate the OEIS-Bayes model almost exactly (per-set $r=0.424$ vs.\
-$0.425$) and came no closer to people, consistent with the observation that networks trained to imitate a
-Bayesian model inherit its behaviour \citep{lake2026hybrid}.
+The setting is Tenenbaum's number game \citep{tenenbaum2000rules}.
+A learner sees a few numbers from a hidden concept, say $16, 8, 2, 64$, and judges which other numbers between 1 and 100 also belong to it.
+People's answers look rule-like for some example sets (powers of two here) and graded by similarity for others, as when $16, 23, 19, 20$ lead them to accept numbers near 20.
+A Bayesian model accounts for both \citep{tenenbaum2001generalization}.
+It keeps a prior over a list of candidate concepts and assumes the examples were sampled at random from the true one.
+That assumption gives the \emph{size principle}.
+If a small concept contains every example, this would be a ``suspicious coincidence'' unless the small concept were the true one, so small concepts gain weight with every new example.
+The same account has been applied to word learning \citep{xu2007word} and to generalization more broadly \citep{shepard1987toward}.
 
-So the model's fit comes mostly from \emph{which} concepts are on the list, not from Bayes. This is the
-familiar worry that Bayesian models are flexible enough to fit almost anything once the prior and hypothesis
-space are free \citep{jones2011bayesian,bowers2012bayesian}. The usual reply is that the model's \emph{structural}
-claims are still testable \citep{griffiths2012bayesians}. This project takes that reply literally. It asks
-which constraints \emph{every} Bayesian learner must satisfy, whatever its prior and list. It then tests
-those constraints on a learned system that is built without any explicit list.
+This account has a lot of freedom, though.
+The prior and the list of concepts are chosen by the modeler, and for any one example set they can be chosen to reproduce any pattern of answers (I show how in the tests section).
+In that sense a Bayesian model is a mapping from a list and a prior to answers, and with both free, some setting of them fits each example set taken on its own.
+A good fit therefore says more about how well the list and prior were chosen than about whether the learner computes a posterior.
 
-\paragraph{The learned system.} The test subject is a large language model, Claude Haiku~5.5, queried through
-an API. It is \emph{not} offered as a model of human cognition, and its training objective is irrelevant to the
-argument. It serves two purposes. First, it is an \emph{existence proof}: a system whose answers resemble
-people's, which can be checked for whether it is Bayesian underneath. Second, it is a \emph{model organism}, in
-the spirit of using cognitive-psychology methods on artificial systems \citep{binz2023using}. It allows
-experiments that would be impractical with people: 50--100 answers for every judgment, each learner's complete
-answer set over all 100 numbers, and instructions changed one sentence at a time. Patterns found this way can then be
-checked in human data.
+But one prior has to serve every example set, and an example can act on it only by ruling out the concepts that lack it.
+The size principle does not change this, since it weighs each concept by its size, whichever example was shown.
+That ties together judgments made after different examples, whatever the prior and whatever the list, and the 5 and 89 case above is one such tie.
+I derive two of these constraints and use them to ask whether a learner is Bayesian without fitting it.
+The main one, the \emph{exchange-rate test}, checks that generalizing from $x$ to $y$ and from $y$ to $x$ differ only through one weight per number.
 
-\paragraph{Contributions.}
-\begin{itemize}
-  \item Three prior-free tests (\S\ref{sec:theory}): an \emph{exchange-rate} identity that every Bayesian learner of
-  this class must satisfy, a rule-level version of it, and two measures of the size principle in which the
-  prior cancels.
-  \item A learned system that has a human-like size principle but fails the exchange-rate test decisively, in a
-  structured way: examples evoke the concepts they are typical of (\S\ref{sec:results}).
-  \item A targeted manipulation that separates two explanations of the failure. One is a Bayesian learner that
-  believes examples are chosen to be typical; the other is examples choosing which hypotheses are
-  considered. Both components turn out to be present (\S\ref{sec:manip}).
-  \item The same kind of violation in human data, in a direction specified in advance (\S\ref{sec:humans}).
-\end{itemize}
+Two learners can give similar answers through different computations, and a good correlation with Bayesian predictions would make both of them look Bayesian.
+Large language models are an obvious case, since their answers on tasks like this one often look like people's \citep{binz2023using}.
+Testing the constraints also needs data that the human data set does not have, with many answers per judgment, answers that name a whole rule, and instructions that can be changed one sentence at a time.
+A language model gives all of this cheaply, so I used Claude Haiku~5.5 as a test subject I could sample heavily.
+Its answers resemble people's, which is the case where a fit cannot settle the mechanism.
+I then run the same exchange-rate test on people.
 
-\section{Hypothesis}\label{sec:hyp}
+Haiku fails both tests, and people pass the one test their data allow.
+To explain Haiku's failure, I propose a cue-then-weigh account in which the shown example also affects which concepts are considered.
+It keeps the parts of the standard model that Haiku does follow.
+A Bayesian learner who believes a teacher chose the examples could produce the same pattern, so I tell the two apart by changing one sentence in the instructions about how the examples were drawn.
 
-The standard account makes two claims that are usually tested together. (i) \textbf{Size principle:} the
-posterior weight of a concept falls with its size, more sharply as examples accumulate. (ii) \textbf{Fixed
-hypothesis space:} there is one prior over one list of concepts, and the examples affect the posterior only
-through which concepts contain them. The hypothesis of this project is that (i) is right and (ii) is wrong:
+\section{Related Work}
 
-\begin{quote}
-\textbf{Cue-then-weigh hypothesis.} The shown examples \emph{cue} candidate concepts, each with a strength
-$c(h \mid X)$ that depends on how typical the examples are of $h$. The cued concepts are then weighed by the size principle:
+Bayesian models of cognition have been criticized for being flexible enough to fit almost anything once the prior and the hypothesis space are free \citep{jones2011bayesian,bowers2012bayesian}.
+Their defenders reply that the structural claims of these models are still testable even when the prior is not \citep{griffiths2012bayesians}.
+This project tries to work out that reply for the number game.
+
+Work on sampling assumptions has shown that people do not always apply the size principle at full strength \citep{navarro2012sampling}, and that learners who believe a helpful teacher chose the examples should treat typical examples as stronger evidence \citep{shafto2014rational}.
+That pedagogical learner is still Bayesian, and only its belief about how the examples were produced differs from the standard model.
+
+A separate line of work argues that generating hypotheses and evaluating them are different steps \citep{bonawitz2010deconfounding,dasgupta2017hypotheses}, and that people may consider only a few hypotheses at a time \citep{sanborn2016bayesian}.
+If which hypotheses get considered depends on the example, an example could bring to mind the concepts it is most typical of, much as people judge 99 to be ``virtually'' 100 more readily than the reverse \citep{rosch1975cognitive,tversky1977features}.
+
+Finally, language models are increasingly studied with the methods of cognitive psychology \citep{binz2023using}.
+
+\section{Prior-Free Tests of the Bayesian Model}
+
+\paragraph{The standard model.} A learner is shown a set $X$ of $n$ example numbers and considers candidate concepts $h$, each a set of numbers between 1 and 100. It has a prior $\pi(h)$ over concepts and the likelihood $p(X \mid h) = f_n(h)\,\mathbf{1}[X\subseteq h]$.
+Here $\mathbf{1}[X\subseteq h]$ is 1 if $h$ contains every example and 0 otherwise, and $f_n(h)$ is a positive weight that depends only on the concept and on $n$, not on which members were shown.
+Bayes' rule gives the posterior
 \begin{equation}
-p(h \mid X) \;\propto\; c(h \mid X)\,\pi(h)\,|h|^{-\beta n}\,\mathbf{1}[X \subseteq h].
-\label{eq:cue}
+p(h \mid X) = \frac{\pi(h)\,f_n(h)\,\mathbf{1}[X\subseteq h]}{\sum_{h'} \pi(h')\,f_n(h')\,\mathbf{1}[X\subseteq h']}.
+\label{eq:post}
 \end{equation}
-\end{quote}
+Tenenbaum's model uses strong sampling, $f_n(h) = |h|^{-n}$, where $|h|$ is the number of members of $h$.
+This is what makes small concepts gain weight with every example.
+I leave the prior, the list of concepts and $f_n$ free, which also covers weak sampling ($f_n = 1$) and a size principle of any strength ($f_n = |h|^{-\beta n}$).
 
-\noindent The Bayesian model is the special case $c \equiv 1$. The hypothesis makes five predictions, each tested below.
-\textbf{P1:} a size principle is present, measured without reference to any prior. \textbf{P2:} the
-exchange-rate identity of \S\ref{sec:theory} is violated. \textbf{P3:} the violation is structured: the odds
-between two rules shift towards the rule the example is more typical of. \textbf{P4:} the violation survives
-an explicit statement that examples were drawn at random. This rules out the strongest Bayesian rescue, a
-learner who believes examples are \emph{chosen} to be typical \citep{shafto2014rational}. \textbf{P5:} the same
-signature appears in people.
-
-\section{Prior-free tests of Bayesian generalisation}\label{sec:theory}
-
-Let hypotheses be sets $h \subseteq \{1,\dots,100\}$ with any prior $\pi(h)$. Let the examples $X$, with $|X| = n$, have likelihood
-$p(X \mid h) = f_n(h)\,\mathbf{1}[X\subseteq h]$, where $f_n$ is any positive function of the concept. This class
-includes weak sampling ($f_n = 1$), strong sampling ($f_n = |h|^{-n}$) and a tempered size principle
-($f_n = |h|^{-\beta n}$, \citealp{navarro2012sampling}). The learner's probability of generalising from $X$
-to a new number $y$ is $\Phi(X,y) = \sum_{h \ni y} p(h \mid X)$.
-
-\paragraph{Test 1: the exchange-rate identity.} For a single example $x$, write
-$C(S) = \sum_{h \supseteq S} \pi(h) f_1(h)$. Then $\Phi(x,y) = C(\{x,y\})/C(\{x\})$. Because $C(\{x,y\})$ is
-symmetric in $x$ and $y$,
+When asked whether a number $y$ belongs to the concept, the learner says yes with the posterior probability that the true concept contains $y$, which I call the generalization from $X$ to $y$,
 \begin{equation}
-C(\{x\})\,\Phi(x,y) \;=\; C(\{y\})\,\Phi(y,x)
-\quad\Longleftrightarrow\quad
-L(x,y) := \log\Phi(x,y) - \log\Phi(y,x) = a_y - a_x,
-\label{eq:exchange}
+\Phi(X,y) = \sum_{h \ni y} p(h \mid X).
+\label{eq:phi}
 \end{equation}
-with $a_x = \log C(\{x\})$. Generalising from $x$ to $y$ and from $y$ to $x$ can be asymmetric, but only through
-a single weight per number: the ``exchange rate'' between any two numbers is fixed. Equivalently, around any
-cycle, $\Phi(x,y)\Phi(y,z)\Phi(z,x) = \Phi(x,z)\Phi(z,y)\Phi(y,x)$. This is detailed balance, the condition
-for a reversible Markov chain \citep{kelly1979reversibility}. The identity holds for \emph{every} prior,
-hypothesis space and size-principle strength. It fails when the probability of seeing $x$ depends on more than
-whether $x$ is in $h$, for instance on how typical $x$ is of $h$. It also fails when the set of concepts considered
-depends on $x$, as in Eq.~\eqref{eq:cue}.
 
-\emph{Statistic.} For every pair of one-example sets asked in both directions, estimate $L$ from yes-counts
-with a continuity correction, $\hat p = (k+0.5)/(n+1)$. Fit the weights $a$ by weighted least squares. The
-statistic is the weighted residual sum of squares per degree of freedom. \emph{Null distribution.} Replace the
-data by their nearest Bayesian version: keep each pair's symmetric part, replace the antisymmetric part by the
-fitted $a_y - a_x$, and resimulate binomial counts with the same sample sizes (200 draws). Results are reported
-as the ratio of the observed statistic to the mean of the null, so 1 means consistent with Bayes.
+\paragraph{Why a fit says little.} For one example set, Eq.~\eqref{eq:post} can produce any pattern of generalization.
+Suppose that after $X$ a learner says yes to each number $y$ with probability $g(y)$, with $g = 1$ on the examples.
+For each distinct value $t$ of $g$, take the concept $h_t = X \cup \{y : g(y) \ge t\}$, so these concepts are nested.
+Give $h_t$ posterior weight equal to $t$ minus the next lower value of $g$ (or 0), and give the concept $X$ itself the remaining weight $1 - \max_{y \notin X} g(y)$.
+The weights of the concepts that contain $y$ then add up to $g(y)$, and the prior $\pi(h_t) \propto \text{weight}/f_n(h_t)$ produces these weights.
+So some prior fits the answers to any one example set.
+One prior cannot fit the answers to every example set at once, though, since the same $\pi$ and $f_n$ enter the posterior after every $X$.
+The two tests below compare answers after different examples.
 
-\paragraph{Test 2: rule-level exchange.} When each answer names a clean rule, the learner's answers can be
-treated as draws from $p(h \mid x)$. Then for any two rules $h, h'$ that both contain $x$,
+\paragraph{Test 1: rule odds.} In thinking mode, where Haiku reasons before answering (see Methods), it almost always answers with a clean rule, such as exactly the primes, so each answer can be read as one concept drawn from the posterior after a single example $x$.
+By Eq.~\eqref{eq:post}, every concept that contains $x$ gets $p(h \mid x) = \pi(h) f_1(h)/Z(x)$ ($f_1$ is $f_n$ with one example), where $Z(x) = \sum_{h' \ni x} \pi(h') f_1(h')$ is the same for all of them.
+For two rules $h, h'$ that both contain $x$, $Z(x)$ cancels,
 \begin{equation}
-\frac{P(h \mid x)}{P(h' \mid x)} = \frac{\pi(h) f_1(h)}{\pi(h') f_1(h')},
+\frac{p(h \mid x)}{p(h' \mid x)} = \frac{\pi(h) f_1(h)}{\pi(h') f_1(h')},
 \label{eq:rule}
 \end{equation}
-which does not depend on $x$. This is Luce's independence of irrelevant alternatives \citep{luce1959individual}
-applied to hypotheses. Heterogeneity of the log-odds across the examples a rule pair shares is measured with
-Cochran's $Q$. Its null distribution is simulated from Bayesian learners whose prior is fitted to the data by
-maximum likelihood.
+and the right side does not depend on $x$.
+In words, showing $x$ only removes the concepts that do not contain it, and removing options cannot change the odds between the ones that remain.
+This is Luce's independence of irrelevant alternatives \citep{luce1959individual} applied to concepts.
+Shown 5 or 89, which are both odd and both prime, Haiku has to give the same odds of primes to odd numbers.
+For each pair of rules I measure how much its log odds vary across the examples the two rules share, with Cochran's $Q$ (a weighted sum of squared deviations from the pooled log odds) divided by its degrees of freedom.
+I compare this with simulated Bayesian learners whose prior is fitted to the data by maximum likelihood.
 
-\paragraph{Test 3: the size principle without a prior.} (a) \emph{Excess narrowing.} Compare example sets $X$
-and $X^+ = X \cup \{y\}$. Under weak sampling, seeing $y$ only removes concepts that lack $y$, so the
-$X^+$-posterior equals the $X$-posterior conditioned on $y \in h$. The learners shown $X$ who said
-``yes'' to $y$ are therefore a sample from exactly the posterior predicted for $X^+$. Excess narrowing is their breadth
-(the share of other numbers they accept) minus the breadth of learners actually shown $X^+$. It is zero under
-weak sampling for every prior and positive under a size principle. (b) \emph{Strength.} For two rules
-$h, h' \supseteq X^+$, the prior cancels in the before--after difference:
-$\Delta \log\text{odds}(h:h') = -\beta \log(|h|/|h'|)$. Strong sampling gives $\beta=1$.
+\paragraph{Test 2: the exchange rate.} People's answers are yes or no judgments about single numbers, not named rules, so Test 1 cannot be run on them.
+Test 2 needs only yes rates.
+Take two numbers $x$ and $y$ and ask both one-example questions, ``shown $x$, is $y$ in?''
+and ``shown $y$, is $x$ in?''.
+Write $\Phi(x,y)$ for $\Phi(\{x\},y)$, the generalization from the single example $x$ to $y$.
+Putting Eq.~\eqref{eq:post} into Eq.~\eqref{eq:phi} gives \[ \Phi(x,y) = \frac{\sum_{h \ni x,y} \pi(h) f_1(h)}{\sum_{h \ni x} \pi(h) f_1(h)} = \frac{W(\{x,y\})}{W(\{x\})}, \] where $W(S) = \sum_{h \supseteq S} \pi(h) f_1(h)$ is the total weight of the concepts that contain all of $S$.
+The numerator $W(\{x,y\})$ is the same in both directions, so dividing one direction by the other leaves $\Phi(x,y)/\Phi(y,x) = W(\{y\})/W(\{x\})$.
+Taking logs,
+\begin{equation}
+\log\Phi(x,y) - \log\Phi(y,x) = a_y - a_x, \qquad a_x = \log W(\{x\}).
+\label{eq:exchange}
+\end{equation}
+So generalizing from $x$ to $y$ can be easier than the reverse, but only through one number $a_x$ per number $x$, which says how much weight the concepts containing $x$ carry.
+As with currencies, where every exchange rate follows from one value per currency, every pairwise asymmetry here follows from one value per number, hence the name.
+For example, take only two concepts, odd numbers (50 members) and primes (25 members), each with prior $0.5$, and strong sampling.
+Then $W(\{5\}) = 0.5/50 + 0.5/25 = 0.03$ and $W(\{9\}) = 0.01$, since 9 is odd but not prime.
+Shown 5, the chance of saying yes to 9 is $\Phi(5,9) = 0.01/0.03 = 1/3$, and shown 9, the chance of saying yes to 5 is $\Phi(9,5) = 0.01/0.01 = 1$.
+The two directions differ a lot, but only in the way Eq.~\eqref{eq:exchange} allows.
+An equivalent statement is that around any loop of numbers $x \to y \to z \to x$ the log asymmetries add up to zero, as in a reversible Markov chain \citep{kelly1979reversibility}.
+Eq.~\eqref{eq:exchange} fails when the chance of being shown $x$ depends on more than whether $x$ is in $h$, or when the concepts considered depend on $x$.
 
-\paragraph{Validation.} Every test was run on simulated Bayesian learners before the real data were examined.
-The exchange-rate ratio was $1.00$ and $1.02$ in two simulated worlds, and the test detected an injected cyclic
-violation of $0.15$ log-odds every time at $n=100$. Simulated answer slips (false ``yes'' up to 5\%, omissions up
-to 20\%) gave ratios of $0.98$--$1.06$. The rule-level test rejected in $0/20$ simulated worlds. The $\beta$
-estimator recovered true values $0, 0.5, 1$ as $0.08, 0.57, 1.01$. Excess narrowing was $0.000$ at $\beta = 0$.
-An earlier narrowing estimator, which extrapolated to full endorsement, was found to be biased in this step and
-was discarded.
+To test it, I take every pair of numbers asked in both directions and estimate each $\Phi$ from yes counts ($k$ yes out of $m$ answers gives $(k+0.5)/(m+1)$).
+I then fit one weight $a_x$ per number by weighted least squares and measure how badly Eq.~\eqref{eq:exchange} fits, as the weighted residual sum of squares per degree of freedom.
+Only differences of the $a_x$ matter, so I set one to 0; the fit does not depend on this choice.
+Even a Bayesian learner leaves some misfit from sampling noise.
+To measure that noise I build the nearest Bayesian version of the data.
+For each pair I keep the average of $\log\Phi(x,y)$ and $\log\Phi(y,x)$, set their difference to the fitted $a_y - a_x$, and convert back to yes rates, so the result satisfies Eq.~\eqref{eq:exchange} exactly.
+I then resample the yes counts from these rates 500 times and recompute the statistic each time, which gives the \emph{null} distribution of the statistic under Bayes.
+I report the observed statistic divided by the null mean, the \emph{exchange-rate ratio}, so 1 means consistent with Bayes.
+For a fixed violation this ratio grows with the number of answers per question, so it measures evidence more than size, and ratios from groups with different numbers of answers are not directly comparable.
 
-\section{Methods}\label{sec:methods}
+\paragraph{The size principle.} \emph{Excess narrowing} compares two example sets that differ by one number, $X$ and $X^+ = X \cup \{y\}$.
+Under weak sampling, the posterior after $X^+$ is the posterior after $X$ restricted to the concepts that contain $y$.
+The learners shown $X$ who said yes to $y$ were answering from that restricted posterior, so they should accept as many other numbers as the learners shown $X^+$.
+Excess narrowing is how much more the first group accepts, as a share of the numbers.
+It is zero under weak sampling for any prior, assuming each participant answers from one concept drawn from the posterior, and positive with a size principle.
+To estimate the strength $\beta$, note that adding one example multiplies the odds of two rules by $(|h|/|h'|)^{-\beta}$ while the prior cancels, so the log odds change by $-\beta \log(|h|/|h'|)$.
+In thinking mode I take pairs of rules that both contain $X^+$ and are named at least twice after both $X$ and $X^+$, compute how their log odds change from $X$ to $X^+$, and regress that change on $\log(|h|/|h'|)$ through the origin, so the slope is $-\beta$.
+Strong sampling gives $\beta = 1$ and weak sampling $\beta = 0$.
 
-\paragraph{Human data.} \citet{bigelow2016large} collected judgments on 255 example sets. Each participant rated
-about 30 numbers per set, which gives roughly 10 responses per (example, number) cell for the one-example sets.
-The analyses use the 55 one-example sets (Tests 1--2) and the 111 nested pairs $(X, X^+)$ that occur in the data
-(Test 3).
+\paragraph{Assumptions and validation.} These results hold for one learner, or for a group sharing one prior.
+A mixture of Bayesian learners with different priors can break both tests and can also produce excess narrowing, which matters more for people than for one fixed network.
+Both tests survive two kinds of noise.
+A lapse that makes the learner say no with a probability that depends only on the shown example $x$ adds the same constant to every $\log\Phi(x,\cdot)$, which $a_x$ absorbs.
+Answers drawn from a sharpened posterior, proportional to $p(h \mid X)^\gamma$, are the same as answers from a learner with prior $\pi^\gamma$ and likelihood $f_n^\gamma$, which is still in the class, although it multiplies $\beta$ by $\gamma$.
+Before looking at real data, I ran every test on simulated Bayesian learners.
+The exchange-rate ratio stayed close to 1, also with simulated answer slips, and with 100 answers per question the test caught every small added asymmetry that per-number weights could not absorb.
+The rule-odds test never rejected a simulated Bayesian learner, and the $\beta$ estimator recovered the true $\beta$ closely.
 
-\paragraph{Model participants.} One API call is one participant. The prompt follows the human instructions: ``A
-computer program has a hidden set of numbers between 1 and 100, defined by some concept or rule. It picked these
-random examples from the set: \ldots''. All 100 numbers then appear in a fresh random order, and the model
-lists those it thinks are in the set, as structured output. There are two modes. In \emph{quick} mode
-deliberation is disabled. In \emph{thinking} mode the model reasons privately before answering, and only the
-answer is returned. Sampling uses the model's default setting. The main run collected 100 quick and 50 thinking
-participants per set for the 55 one-example sets and the 83 further sets needed for the nested pairs (20,700
-calls). The manipulation (\S\ref{sec:manip}) added 13,800 calls. Its predictions were written down before data
-collection, together with a dated amendment explained there. All calls were logged append-only, and every call was
-served by the requested model. The total API cost was about \$12.
 
-\paragraph{Answers that name only the example.} In quick mode, 40\% of one-example answers name nothing beyond the example
-itself; in thinking mode, 1\%. Such answers act like a per-example lapse. A lapse rate that depends only on $x$
-rescales $\Phi(x,\cdot)$, so it is absorbed by $a_x$ in Eq.~\eqref{eq:exchange} and cannot create a violation.
-Dropping these answers raises the quick-mode exchange ratio from $2.69$ to $3.58$. They can, however, inflate
-excess narrowing, so Test 3 drops them for every group, humans included.
+\section{Methods}
 
-\section{Results}\label{sec:results}
-
-\subsection{The model looks like a human learner}
-
-On the one-example sets, the model's yes-rates correlate with people's at $r=0.53$ (quick) and $0.60$
-(thinking). This is pooled over all example--number cells. In a pilot, quick mode had the same split-half
-reliability as people ($0.655$ vs.\ $0.649$), while thinking mode was almost deterministic ($0.97$).
-Thinking-mode answers are clean rules (192 distinct rules over 2,750 answers; the most common are even numbers, odd
-numbers, primes, multiples of 3 and of 5, and squares). Quick-mode answers are noisy versions of rules.
-
-\textbf{P1 (size principle): confirmed.} Adding an example the learner already believed still narrows its
-answers beyond what discarding inconsistent rules would produce (Fig.~\ref{fig:main}C). Excess narrowing is
-$0.169$ $[0.139, 0.200]$ for people, $0.138$ $[0.116, 0.161]$ for quick mode and $0.100$ $[0.077, 0.123]$ for
-thinking mode (95\% bootstrap intervals over nested pairs). Across the nested pairs shared with people, quick
-mode's narrowing tracks people's ($r = 0.39$ $[0.11, 0.60]$); thinking mode's does not ($r=0.07$). In thinking
-mode the strength is measurable from recurring rules: $\beta = 1.53$ $[1.04, 2.24]$, at least as strong as strong
-sampling.
-
-\subsection{But it is not Bayesian}
-
-\textbf{P2 (exchange-rate violation): confirmed.} Table~\ref{tab:exchange} and Fig.~\ref{fig:main}A give the
-results. For both modes the statistic is several times its Bayesian null ($p = 0.005$, the smallest value
-possible with 200 null draws). The result survives restricting the test to pairs where both directions are
-well away from 0 and 1. Restricting to pairs with both directions at least 10\% leaves quick mode at $1.72$. Restricting
-thinking mode to $[5,95]$, $[10, 90]$ and $[20,80]$\% gives $4.73$, $3.80$ and $1.46$, all with $p = 0.005$. For people
-the test does not reject (ratio $1.02$), but with about 10 responses per cell it has little power. Section~\ref{sec:humans}
-returns to people.
+\paragraph{Design.} Every analysis uses one of two kinds of example set, both taken from the human data and given unchanged to Haiku (Table~\ref{tab:design}).
+The first kind is the 55 sets with a single example: shown $x$, which numbers are in the concept?
+Tests 1 and 2 use the same answers to these sets but read them differently.
+Test 1 reads the whole rule an answer names, and Test 2 reads only whether each number was accepted.
+The second kind is every pair of sets $(X, X^+)$ in the human data where $X^+$ adds one number to $X$.
+There are 111 such nested pairs, and they serve the size principle.
+The manipulation in Section~\ref{sec:manip} repeats the Haiku runs on the same sets with two other wordings of the instructions.
 
 \begin{table}[t]
 \centering\small
-\caption{Exchange-rate test (Test 1). The ratio is the observed inconsistency divided by its mean under the nearest Bayesian
-version of the same data; Bayes predicts 1.}
-\label{tab:exchange}
-\begin{tabular}{lcccc}
+\caption{Which data each analysis uses. Learners are given with answers per example set (for people, answers per cell, one shown number with one judged number).}
+\label{tab:design}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.19\columnwidth}*{2}{>{\raggedright\arraybackslash}p{0.26\columnwidth}}>{\raggedright\arraybackslash}p{0.17\columnwidth}}
 \toprule
- & responses per cell & statistic & Bayesian null & ratio ($p$) \\
+Analysis & Example sets & Learners & What is read \\
 \midrule
-People & 10 & 0.724 & $0.714 \pm 0.021$ & 1.02 (0.30) \\
-Haiku, quick & 100 & 2.559 & $0.950 \pm 0.034$ & \textbf{2.69} (0.005) \\
-Haiku, thinking & 50 & 3.574 & $0.685 \pm 0.027$ & \textbf{5.22} (0.005) \\
+Test 1: rule odds & 55 one-example sets & Haiku thinking (50) & the rule named \\ \addlinespace[3pt]
+Test 2: exchange rate & the same 55 sets; pairs of shown numbers judged both ways & people ($\approx$10), Haiku quick (100), Haiku thinking (50) & yes or no for each number \\ \addlinespace[3pt]
+Size principle & 111 nested pairs $(X, X^+)$ & all three; $\beta$ from thinking only & yes or no; rules for $\beta$ \\ \addlinespace[3pt]
+Sampling wording & all of the above, 3~wordings & Haiku thinking (50) & both \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\begin{figure}[t]
+\paragraph{Human data.} \citet{bigelow2016large} collected yes or no judgments on 255 example sets.
+Each participant rated about 30 numbers per set, which gives roughly 10 responses per question (one example number and one number to judge, which I call a \emph{cell}) for the one-example sets.
+
+\paragraph{Haiku participants.} One API call is one participant.
+The prompt follows the human instructions (``A computer program has a hidden set of numbers between 1 and 100, defined by some concept or rule.
+It picked these random examples from the set: \ldots''), lists all 100 numbers in a fresh random order, and asks for the members as structured output.
+So each Haiku participant judges every number, and a yes to $y$ means $y$ is on its list.
+In \emph{quick} mode deliberation is turned off and answers look like noisy rules.
+In \emph{thinking} mode Haiku reasons privately first and its answers are almost always clean rules, so the rule-odds test uses thinking mode.
+A thinking-mode answer is identified with the exact set it names plus the shown example, so ``primes'' means exactly the 25 primes up to 100. This strictness barely matters, since very few answers come close to primes or odd numbers without matching exactly.
+The rule-odds test uses \emph{recurring rules}, those named at least four times, which cover 93\% of answers.
+Table~\ref{tab:design} gives the number of participants per set, and the whole study took about 37,000 calls and cost about \$12.
+
+\paragraph{Answers that name only the example.} In quick mode 40\% of one-example answers list only the example, against 1\% in thinking mode.
+Such a lapse is absorbed by $a_x$ and cannot create an exchange-rate violation (dropping them makes quick mode's violation larger, not smaller), but it can inflate excess narrowing, so I drop these answers in every group for that measure.
+
+\begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{fig1.pdf}
-\caption{Haiku has a size principle but is not Bayesian. \textbf{A}~Exchange-rate test; the dashed line is the Bayesian
-value for any prior. \textbf{B}~Thinking mode: log odds of answering ``primes'' rather than ``odd numbers'' when shown
-each odd prime. Every example shown is in both rules, so Bayes requires a flat line. \textbf{C}~Excess
-narrowing beyond the no-size-principle prediction, with answers naming only the examples dropped; 95\% bootstrap
-intervals over nested pairs.}
+\caption{People pass the exchange-rate test that Haiku fails, and both show a size principle.
+\textbf{A}~Exchange-rate ratio: how badly Eq.~\eqref{eq:exchange} fits the data, divided by how badly it fits
+simulated Bayesian data of the same size (log scale; 1 is what Bayes predicts for any prior). The test compares each point
+with its gray band, the 95\% range of the ratio in 500 data sets simulated from the nearest Bayesian learner at the
+same sample size. Error bars are 95\% bootstrap intervals over the 55 shown examples. Because sparse data push the
+ratio toward 1, ratios are comparable only at equal $n$ (here $n$ counts responses per cell, printed below each point, not examples). Hollow markers cut
+Haiku's data to the human $n$; their bars span the middle 95\% of 100 subsamples (a spread, not a confidence
+interval), and all 100 subsamples lie above their own band.
+\textbf{B}~Thinking mode: log odds of naming ``primes'' rather than ``odd numbers'' for each shown odd prime, with
+95\% Jeffreys intervals on the share of ``primes'' among answers naming either rule. This is one of the 63 rule pairs
+in the rule-odds test. Bayes allows a flat line at any height; the dashed line is the pooled level, one such flat
+line, and a likelihood-ratio test of equal odds rejects it ($G$ in the panel is that test's statistic, on 14 df). \textbf{C}~Excess narrowing: for example sets $X$ and $X^+ = X \cup \{y\}$, the share of numbers accepted
+by learners shown $X$ who also accepted $y$, minus the share accepted by learners shown $X^+$. Answers naming only the
+examples are removed. Small dots are nested pairs with at least 5 learners in each group (56 of the 111 for people, 106 for quick mode, 90 for thinking mode); large markers are means with 95\% bootstrap intervals that
+resample the smaller set $X$, keeping all of its pairs together. The dashed line at zero is a learner with no
+size principle. For people this is an upper bound, since a mix of people with different priors can also produce it.}
 \label{fig:main}
-\end{figure}
+\end{figure*}
 
-\textbf{P3 (structure): confirmed.} The rule-level test (Test 2) on thinking mode gives $Q/\text{df} = 3.88$ on 151
-df from 63 rule pairs. The Bayesian null has mean $0.57$ and 95th percentile $0.69$ ($p=0.005$). Table~\ref{tab:swings} lists the
-largest swings. Each example shown belongs to both rules, so Bayes requires constant odds. Instead, the odds
-favour whichever rule the example is a more typical member of. The number 5 is a stereotypical odd number,
-while 89 is ``obviously'' prime. The number 81 is a salient square but an unremarkable odd number. Fig.~\ref{fig:main}B
-shows the full sequence for primes against odds. In quick mode, the four non-gradient features specified in
-advance (upward vs.\ downward, factor-to-multiple, within-decade, graded magnitude ratio) explain only 13\% of
-the violation, and in thinking mode none of it. Most of the violation lies in these rule-specific cueing
-effects. There is also a hint that ``multiples of $a$'' gains when $a$ itself is shown ($+0.31$ log-odds), but
-the bootstrap interval over rules includes zero ($[-0.07, 0.75]$), so this is not claimed.
+\section{Results}
+
+\subsection{On the surface, a human-like learner}
+
+On the one-example sets Haiku's yes-rates correlate with people's ($r=0.53$ in quick mode and $0.60$ in thinking mode).
+In a pilot, quick mode was about as consistent across split halves as people, while thinking mode was almost deterministic.
+
+Both modes show a size principle (Fig.~\ref{fig:main}C).
+Excess narrowing is clearly above zero for people and for both modes, largest for people and smallest in thinking mode.
+Across the nested pairs, quick mode's narrowing tracks people's ($r = 0.39$) and thinking mode's does not ($r=0.07$).
+For people this value is an upper bound, since people with different priors can produce excess narrowing without any size principle.
+In thinking mode, recurring rules give $\beta \approx 1.5$, with an interval above 1 (Table~\ref{tab:manip}), so the size principle is at least as strong as strong sampling.
+Part of this may come from thinking mode being nearly deterministic, since a sharpened posterior inflates $\beta$.
+
+
+\subsection{The exchange rates do not hold}
+
+The exchange-rate identity fails for both modes (Table~\ref{tab:exchange}, Fig.~\ref{fig:main}A).
+The observed misfit lies far outside the null distribution, so $p = 0.002$ only reflects the 500 null draws.
+Pairs where one direction is near 0\% or 100\% contribute much of the misfit, because their log rates are extreme.
+Dropping these pairs lowers the ratio, but at every cutoff I tried the test still rejects Bayes in both modes.
+
+People's ratio is $1.01$, inside the Bayesian range, and this is not for lack of power.
+When I cut Haiku's data down, cell by cell, to the number of people who answered each question (about 10), its ratio gets closer to 1, but the test still rejects Bayes in all 100 random subsamples (hollow markers in Fig.~\ref{fig:main}A).
+So with data as sparse as the human data, a violation as large as Haiku's would be caught every time, and people show none.
 
 \begin{table}[t]
 \centering\small
-\caption{Rule choice depends on the example (thinking mode, 50 answers per example). Entries are counts of answers
-naming each rule. Bayes requires the ratio to be the same in every row of a block.}
+\caption{Exchange-rate test. The statistic is the weighted residual sum of squares per degree of freedom of
+Eq.~\eqref{eq:exchange}. Observed value, null mean $\pm$ SD over 500 simulated Bayesian data sets, and
+their ratio (Bayes predicts 1). A cell is one shown number paired with one judged number.}
+\label{tab:exchange}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccc}
+\toprule
+ & resp./cell & observed & null & ratio ($p$) \\
+\midrule
+People & 10 & 0.724 & $0.715 \pm 0.022$ & 1.01 (0.34) \\
+Quick & 100 & 2.559 & $0.947 \pm 0.032$ & \textbf{2.70} (0.002) \\
+Thinking & 50 & 3.574 & $0.684 \pm 0.025$ & \textbf{5.23} (0.002) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\subsection{Which rule is picked depends on the example}
+
+The rule-odds test shows where the violation comes from.
+In thinking mode, the odds between two rules vary across the shown examples several times more than they do for simulated Bayesian learners ($Q/\text{df} = 3.88$ against a null mean of $0.57$, $p=0.005$).
+In Table~\ref{tab:swings} every example in a block belongs to both rules, so Bayes requires the same odds in every row.
+Instead the odds lean toward the rule the example seems more typical of.
+The number 5 is a stereotypical odd number, 89 is mostly notable for being prime, and 81 is a salient square but an unremarkable odd number (Fig.~\ref{fig:main}B shows every odd prime among the shown examples).
+Most blocks fit this reading.
+Before the analysis I also fixed four simple features of a pair $(x,y)$ that could produce a violation, since no per-number weights $a_x$ can mimic them: whether $y$ is larger than $x$, whether one number divides the other, whether both are in the same decade, and their magnitude ratio.
+Adding them to the fit of Eq.~\eqref{eq:exchange} removes only a small part of the misfit in quick mode and none in thinking mode, so most of the violation sits in rule-specific shifts like those in Table~\ref{tab:swings}.
+
+\begin{table}[t]
+\centering\small
+\caption{Counts of thinking-mode answers naming each rule (50 per example; sq.\ = perfect squares, $3k$ =
+multiples of 3; remaining answers named other rules). Each column group is a block of examples that belong to both
+rules, and Bayes requires the same ratio in every row of a block.}
 \label{tab:swings}
+\setlength{\tabcolsep}{2.5pt}
 \begin{tabular}{rr@{\,:\,}l c rr@{\,:\,}l c rr@{\,:\,}l}
 \toprule
-shown & odds & primes && shown & odds & squares && shown & evens & mult.\ of 3 \\
+shown & odd & prime && shown & odd & sq. && shown & even & $3k$ \\
 \midrule
 5 & 31 & 7 && 1 & 46 & 3 && 6 & 39 & 5 \\
 23 & 7 & 43 && 25 & 6 & 38 && 12 & 19 & 26 \\
 31 & 37 & 13 && 81 & 3 & 37 && 30 & 7 & 24 \\
-89 & 4 & 45 && && && 72 & 28 & 2 \\
+89 & 4 & 45 && \multicolumn{3}{c}{} && 72 & 28 & 2 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\subsection{Surgical manipulation: belief about sampling, or examples choosing hypotheses?}\label{sec:manip}
+\section{Explaining the Violation}
 
-The exchange-rate identity assumes the learner treats every member of a concept as equally likely to be
-shown. A Bayesian learner who believes examples are \emph{chosen to be typical} \citep{shafto2014rational} would
-violate it in exactly the way just described. This rescue makes a sharp prediction: the violation should
-shrink to zero when the learner is told that examples were drawn uniformly at random. The cue-then-weigh
-hypothesis predicts that a large violation remains (P4).
+\subsection{Cue then weigh}
 
-\paragraph{Design.} The design changes only the sentence about how the examples were chosen. \emph{Teacher:} ``The teacher chose these
-examples from the set to help you figure out the concept.'' \emph{Explicit random:} ``It drew these examples
-from the set with a random number generator, so every number in the set was equally likely to be drawn; the
-examples were not chosen to be typical or helpful.'' \emph{Original:} the main-run wording (``picked these
-random examples''). Sets, sample sizes and analysis code were identical to the main run.
+The standard model makes two claims that are usually tested together.
+One is the size principle, which Haiku shows.
+The other is that the examples affect the posterior only through which concepts contain them, since the likelihood in Eq.~\eqref{eq:post} does not depend on which member of $h$ was shown, and the swings in Table~\ref{tab:swings} say this is where Haiku departs.
+On a \emph{cue-then-weigh} account, the examples $X$ first cue candidate concepts with a strength $c(h \mid X)$ that depends on how typical the examples are of $h$, and the cued concepts are then weighed by their prior and the size principle,
+\begin{equation}
+p(h \mid X) \;\propto\; c(h \mid X)\,\pi(h)\,|h|^{-\beta n}\,\mathbf{1}[X \subseteq h],
+\label{eq:cue}
+\end{equation}
+where $c(h \mid X)$ is the cue strength, $n=|X|$, $|h|$ is the size of the concept and $\beta$ sets the strength of the size principle, so the last three factors are Eq.~\eqref{eq:post} with $f_n(h) = |h|^{-\beta n}$.
+The standard model is the case $c \equiv 1$.
 
-\emph{Amendment.} A first launch showed that in quick mode the new wordings make the model mostly answer with
-only the example (90\% under explicit random, 72\% under teacher). A wording pilot then showed that thinking mode
-generalises under every wording (0--7\% such answers). The comparison would otherwise compare different mixtures
-of declining to generalise and generalising, so the manipulation was run in thinking mode only. This change was recorded before
-any thinking-mode manipulation data were collected.
+\subsection{Relation to the standard model}
+
+Eq.~\eqref{eq:cue} keeps the standard model and adds one factor.
+With $c \equiv 1$ and $\beta = 1$ it is Tenenbaum's model, and with $c \equiv 1$ and $\beta < 1$ it has a weakened size principle of the kind \citet{navarro2012sampling} report.
+Unless the cue factors as $c(h \mid x) = u(x)\,v(h)$, in which case $u$ cancels and $v$ folds into the prior, it breaks Eqs.~\eqref{eq:rule} and~\eqref{eq:exchange}.
+For two rules that both contain $x$, the odds in Eq.~\eqref{eq:rule} pick up the factor $c(h \mid x)/c(h' \mid x)$, which then changes with $x$, so 5 can favor odd numbers while 89 favors primes.
+In the same way the numerator of $\Phi(x,y)$, $\sum_{h \ni x,y} c(h \mid x)\,\pi(h)\,f_1(h)$, now depends on which of the two numbers was shown, and Eq.~\eqref{eq:exchange} fails.
+
+The rest of the standard model's behavior survives: the factor $\mathbf{1}[X \subseteq h]$ still rules out every concept that misses an example, so the learner never extends a concept the examples contradict.
+The cue effect is also bounded, while the size principle grows with the number of examples.
+If $1/K \le c(h \mid X)/c(h' \mid X) \le K$ with $K$ not growing with the number of examples, the log posterior odds of $h$ to $h'$ differ from the standard model's by at most $\log K$, while the size principle moves them by $\beta n \log(|h'|/|h|)$.
+After $16, 8, 2, 64$, strong sampling favors powers of two (7 numbers) over even numbers (50) by a factor of $(50/7)^4 \approx 2{,}600$, so a cue that favored even numbers tenfold would barely change the answer.
+The account therefore explains why Haiku shows a size principle and rule-like generalization from several examples and still fails tests that use a single example, where the size principle is weakest and the cue matters most.
+
+\subsection{Two readings of the cue}
+
+Both tests assume that examples count only through which concepts contain them, and the cue breaks that assumption.
+There are two ways to read the cue.
+
+On the cue account, an example brings the concepts it is typical of to mind more readily, so it changes which concepts the learner considers, whatever the learner believes about the task.
+
+On the pedagogical reading, Haiku is an ordinary Bayesian learner that believes typical members are more likely to be shown, for example because a helpful teacher chose them.
+This is a simple version of the pedagogical learner of \citet{shafto2014rational}.
+If $c(h \mid x) = t(x,h)$ is the typicality of $x$ in $h$, Eq.~\eqref{eq:cue} is Bayes with the likelihood $p(x \mid h) = t(x,h)/T(h)$, where $T(h) = \sum_{x' \in h} t(x',h)$, and the prior $\pi'(h) \propto \pi(h)\,|h|^{-\beta}\,T(h)$.
+So after one example the two readings fit the same answers.
+
+They differ in where the typicality comes from.
+For the pedagogical learner it comes from a belief about how the examples were chosen, so it should go away when the learner is told the examples were drawn at random.
+For the cue account it comes from what the examples bring to mind, so it should stay.
+Before collecting the data, I wrote down the cue account's prediction that most of the violation would survive being told the examples were random.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2.pdf}
+\caption{Sampling-instruction manipulation (thinking mode; ``Random'' is the explicit-random wording).
+All conditions have 50 answers per cell. \textbf{A}~Exchange-rate ratio as in Fig.~\ref{fig:main}A. The
+intervals overlap, so the contrasts between conditions are tested on paired bootstrap differences in the text (200 null draws each).
+\textbf{B}~Rule-odds heterogeneity ($Q$/df, no interval computed). Gray bars reach the 95th percentile of 200
+simulated Bayesian learners with a fitted prior; degrees of freedom differ because each condition yields a
+different set of recurring rules. \textbf{C}~Log odds of ``primes'' to ``odd numbers'' for each shown prime, with
+95\% Jeffreys intervals (points offset sideways). The instruction shifts the overall level, which Bayes allows,
+but the swings between examples, which Bayes forbids, remain in every condition (likelihood-ratio test of equal
+odds, $p < 10^{-9}$ in each). One teacher cell (shown 23: 50 primes, 0 odd numbers) has an open upper bound and is
+clipped.}
+\label{fig:manip}
+\end{figure*}
+
+\subsection{Is it a belief about how examples were chosen?}\label{sec:manip}
+
+I changed only the sentence that says how the examples were chosen.
+The \emph{teacher} version reads ``The teacher chose these examples from the set to help you figure out the concept.''
+The \emph{explicit random} version reads ``It drew these examples from the set with a random number generator, so every number in the set was equally likely to be drawn; the examples were not chosen to be typical or helpful.''
+The \emph{original} wording (``picked these random examples'') already mentions randomness.
+Under both new wordings quick mode mostly stopped generalizing and answered with only the example, as if being told how the examples were chosen made it unwilling to guess.
+A pilot showed that thinking mode generalizes under every wording, so I amended the written plan to thinking mode only before collecting these data.
 
 \begin{table}[t]
 \centering\small
-\caption{Sampling-instruction manipulation (thinking mode, 2,750 answers per condition on one-example sets).
-All exchange ratios have $p=0.005$. $^a$Null mean; the null 95th percentile is about $0.7$ in every condition. $^b$95\% intervals: teacher $[0.13, 2.95]$, original $[1.04, 2.24]$, explicit random $[0.44, 1.64]$.}
+\caption{Sampling-instruction manipulation (thinking mode, 2,750 answers per condition). All exchange ratios have
+$p=0.002$ (500 null draws). $^a$Null mean for the original wording. $^b$95\% bootstrap intervals: teacher $[0.13, 2.95]$, original $[1.04, 2.24]$,
+random $[0.44, 1.64]$.}
 \label{tab:manip}
+\setlength{\tabcolsep}{4pt}
 \begin{tabular}{lcccc}
 \toprule
  & teacher & original & random & Bayes \\
 \midrule
-Exchange ratio (Test 1) & 6.20 & 5.22 & 3.63 & 1 \\
-Rule-level $Q/\text{df}$ (Test 2) & 4.79 & 3.88 & 2.71 & $\approx 0.6$\,$^a$ \\
-``Multiples of $a$'' boost when $a$ is shown & $+0.53$ & $+0.31$ & $+0.11$ & 0 \\
+Exchange ratio & 6.20 & 5.23 & 3.63 & 1 \\
+Rule-odds $Q/\text{df}$ & 4.79 & 3.88 & 2.71 & $0.6$\,$^a$ \\
 Distinct rules & 140 & 192 & 233 & -- \\
-Size-principle strength $\beta$\,$^b$ & 1.24 & 1.53 & 0.91 & 1 (strong) \\
-Correlation with people & 0.55 & 0.60 & 0.55 & -- \\
+$\beta$\,$^b$ & 1.24 & 1.53 & 0.91 & any \\
+$r$ with people & 0.55 & 0.60 & 0.55 & -- \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\begin{figure}[t]
-\centering
-\includegraphics[width=\textwidth]{fig2.pdf}
-\caption{Sampling-instruction manipulation (thinking mode). \textbf{A, B}~Both prior-free tests order the conditions
-teacher $>$ original $>$ explicit random. Neither approaches its Bayesian value (dashed: 1 for A, the null 95th
-percentile for B). \textbf{C}~Odds between ``primes'' and ``odd numbers'' for each shown prime. The instruction
-shifts the overall level, which Bayes allows as a change of prior. The example-to-example swings, which Bayes
-forbids, barely shrink under explicit random sampling (standard deviation 1.79, 1.11, 0.94).}
-\label{fig:manip}
-\end{figure}
+Haiku does respond to the instruction, and in the direction the pedagogical reading predicts (Table~\ref{tab:manip}, Fig.~\ref{fig:manip}).
+Both tests find the most violation under the teacher wording and the least under explicit random.
+But explicit random removes only about 40\% of the exchange-rate excess over the Bayesian value (paired bootstrap interval 9\% to 52\%), so most of the violation remains, as the cue account predicted.
+A pedagogical learner that only partly believes the instruction could leave some violation behind, but the simpler reading is that most of it never depended on the instruction.
+The increase under the teacher wording and the changes in $\beta$ are within noise.
 
-\paragraph{Results.} Table~\ref{tab:manip} and Fig.~\ref{fig:manip} show the results. Two findings stand out.
+Fig.~\ref{fig:manip}C shows the same pattern for primes and odd numbers.
+The instruction moves the overall preference between the two rules, which Bayes allows as a change of prior.
+The swings from one prime to the next stay, which Bayes does not allow.
+Even under explicit random, Haiku strongly prefers primes when shown 7 and is nearly indifferent when shown 31.
 
-\emph{The instruction is taken up, in the direction pedagogical Bayes predicts.} Every violation measure is
-ordered teacher $>$ original $>$ explicit random. Under explicit random the exchange ratio falls by $1.59$.
-A paired bootstrap over example sets gives $[0.38, 2.21]$, and one over participants $[1.03, 2.15]$. The teacher condition raises it by $0.98$; the
-participant bootstrap excludes zero ($[0.29, 1.48]$) but the bootstrap over example sets does not
-($[-0.26, 1.76]$). Under explicit random, $\beta$ moves to $0.91$, close to the strong-sampling value, but the
-$\beta$ intervals overlap across conditions.
+So the violation most likely comes from what the examples bring to mind, as the cue account says, and only a smaller part from what Haiku believes about how they were chosen.
 
-\emph{But most of the violation survives being told that sampling is random} (\textbf{P4: confirmed}). The
-explicit-random exchange ratio is still $3.63$, and the rule-level statistic is still four times its Bayesian null.
-Measured as excess over the Bayesian value, about 60\% of the original violation remains:
-$(3.63-1)/(5.22-1) = 0.62$ for Test~1 and $(2.71-0.6)/(3.88-0.6) = 0.64$ for Test~2. Fig.~\ref{fig:manip}C shows why. The
-instruction shifts the overall preference between rules, which Bayes allows as a change of prior. It hardly
-changes the example-to-example swings, which Bayes forbids. A learner who believes examples are
-random has no Bayesian reason to pick ``primes'' over ``odd numbers'' 42 to 1 when shown 7 but only 25 to 21
-when shown 31, yet that is what the model does under explicit random sampling. The remaining violation is
-what the cue-then-weigh account predicts: the example decides which hypotheses come to mind.
 
-\subsection{The same signature in people}\label{sec:humans}
+\subsection{A trace in people}\label{sec:humans}
 
-The human data have about 10 responses per cell, too few for the overall test. One of the four non-gradient
-features was specified in advance as a targeted contrast: the \emph{divides} asymmetry,
-$[x \mid y] - [y \mid x]$. It asks whether generalising from a factor to a multiple (shown 3, is 12 in?) is easier
-than the reverse, beyond anything per-number weights can absorb. This feature is not of the form
-$g(y)-g(x)$: around the cycle $2 \to 4 \to 8 \to 2$ it sums to $1$, so no prior can produce it. In people the
-coefficient is $+0.111$ log-odds, four standard deviations outside its Bayesian null. It survives a
-bootstrap over participants ($[0.024, 0.156]$) and a Bonferroni correction for the four features
-(\textbf{P5: supported}). Quick mode shows the same effect, larger ($+0.357$, $z = 21$). This is what the cue
-account predicts: a small number such as 3 readily cues ``multiples of 3'', which contains 12, whereas 12 cues
-concepts such as ``multiples of 12'' or ``numbers near 12'' that exclude 3. The direction parallels classic asymmetries of
-similarity \citep{tversky1977features} and reference points \citep{rosch1975cognitive}: people judge 99 to be
-``virtually'' 100 more readily than the reverse.
+People pass the overall test, but a smaller violation could still hide in their data.
+To look for one, I used the four features from the rule-odds results, which I fixed before analyzing the human data.
+One of them is significant in people.
+The divides feature is $+1$ when the shown number divides the judged number and $-1$ in the reverse case, so a positive effect means generalizing from a number to its multiples, such as from 3 to 12, is easier than the reverse.
+No prior can produce this, because Eq.~\eqref{eq:exchange} makes the log asymmetries add up to zero around any loop of numbers, while this feature adds up to 1 around $2 \to 4 \to 8 \to 2$.
+In people the effect is small but reliable ($z = 4.0$, significant after correcting for the four features), and in quick mode it is about three times as large.
+I did not fix its sign in advance, but the direction fits the cue account, since 3 easily brings up ``multiples of 3'', which contains 12, while 12 brings up concepts like ``multiples of 12'' that leave out 3.
+Each human cell pools different people, so a mix of priors could add to this effect, but the simplest reading is that people show a small version of the same cue.
 
-\section{Discussion}\label{sec:disc}
+\section{Discussion}
 
-\paragraph{The story.} A learned system that gives human-like answers in the number game, with a size principle
-of human-like strength, is nonetheless not a Bayesian learner over a fixed hypothesis space. No prior and no
-choice of sampling strength can reproduce its answers. The failure is not noise. It has a specific form: the
-example shown determines which hypotheses are considered. Telling the learner how examples were sampled changes
-part of this, as a pedagogical-sampling Bayesian would predict, but most of it remains when sampling is
-explicitly random. People show the same kind of violation in the one direction where the data are strong
-enough to test. A good Bayesian fit to behaviour is therefore not evidence of a Bayesian mechanism, and
-prior-free identities such as Eq.~\eqref{eq:exchange} are tools for telling the two apart.
+Haiku's answers in the number game look like people's.
+They correlate with people's answers, and both show a size principle.
+On the exchange-rate test they come apart.
+Haiku fails it by a wide margin, while people pass it in data where the same test catches a violation as large as Haiku's every time.
+So similar answers here come from different computations, at least in degree.
+Neither the correlation nor a fit to each example set could show this, since some Bayesian learner fits the answers to any one example set.
+A constraint that links answers across example sets under one shared prior can.
+These constraints belong to Marr's computational level \citep{marr1982vision}, where Bayesian models are usually offered, since they follow from computing a posterior over one fixed list of concepts in which examples count only through membership.
+People passing means that any violation in them is much smaller than Haiku's, and the divides effect suggests that a small one is there.
 
-\paragraph{Relation to the proposal and the earlier phases.} The proposal asked where the number game's list of
-concepts comes from, and whether the problem with a realistic list lies in the concepts, their weights or the size
-principle. The answers now fit together. The size principle survives every test. The fixed list does not.
-The hypotheses are not drawn from a fixed catalogue; they are generated from the examples. This
-explains why swapping in a richer catalogue (the OEIS) made the fit worse: a fixed list, however large, cannot
-make the hypotheses considered depend on the example. It also locates the right role for a catalogue such as the OEIS.
-It is a candidate source for the \emph{cue} function $c(h\mid x)$, for example through how early and how
-prominently a number appears in a sequence, rather than a flat prior. This connects to work on how hypotheses are
-generated \citep{bonawitz2010deconfounding,dasgupta2017hypotheses}. It also connects to sampling-based accounts
-in which a learner considers only a few hypotheses at a time \citep{sanborn2016bayesian}: if which hypotheses are
-sampled depends on the example, the exchange-rate identity fails.
+In Haiku the size principle holds, but examples do not count only through which concepts contain them, and most of that failure survives being told the examples were random.
+This fits the view that hypotheses are generated from the examples and considered a few at a time \citep{sanborn2016bayesian}, since generating hypotheses from the example is what breaks the exchange-rate identity.
 
-\paragraph{Why a language model, and what it does not show.} The model is used as an existence proof and as a
-place to find signatures, not as a theory of people. Its training data surely include discussions of the number
-game and of primes and odd numbers. That does not weaken the existence proof, which only needs \emph{some}
-learned system that looks Bayesian without being Bayesian. Several limits apply. Only one model and one prompt
-family were tested. Quick mode is sensitive to wording, as the amendment showed. The human test of the
-overall identity is underpowered, so the human claim rests on one contrast specified in advance. Finally, the
-cue-then-weigh account was tested only through its qualitative predictions. It was not fitted.
+Haiku's training data likely include discussions of the number game and of primes, but the argument only needs one learner that looks Bayesian on the surface and fails the two tests.
+The most useful next step is a human study built for these tests, with every one-example cell asked in both directions, many more responses per cell and each participant rating all 100 numbers.
+That would make the human exchange-rate test sensitive to much smaller violations and give the first human estimate of $\beta$ from rule odds.
+Other next steps are to run the tests on other models and prompts, check them on mixtures of learners with different priors, and collect typicality ratings to fit an explicit cue model.
 
-\paragraph{Next steps.} Two follow-ups would turn this into a full account. (1) A human study designed for the
-exchange-rate test: every one-example cell asked in both directions with about 50 responses, and each participant rating all
-100 numbers. This would give a powered human test of Eq.~\eqref{eq:exchange} and the first human estimate of
-$\beta$ from rule odds. (2) A quantitative cue model built from OEIS statistics, compared against
-typicality-weighted Bayes on held-out violations.
+\section{Author Contributions and Code}
 
-\newpage
+I did this project alone and did all parts of it, including the project design, the derivations, the experiments and analysis, and the writing.
+AI coding assistants were used to help write analysis code.
+Code and data are available at \url{https://github.com/zehuaw1/oeis-pilot}.
+
+
+
 \small
-\begin{thebibliography}{99}\setlength{\itemsep}{1pt}
+\bibliographystyle{apacite}
 
-\bibitem[Bigelow and Piantadosi(2016)]{bigelow2016large}
-Bigelow, E., \& Piantadosi, S.~T. (2016). A large dataset of generalization patterns in the number game.
-\textit{Journal of Open Psychology Data}, 4(1), e4.
+\setlength{\bibleftmargin}{.125in}
+\setlength{\bibindent}{-\bibleftmargin}
 
-\bibitem[Binz and Schulz(2023)]{binz2023using}
-Binz, M., \& Schulz, E. (2023). Using cognitive psychology to understand GPT-3. \textit{PNAS}, 120(6),
-e2218523120.
+\bibliography{references}
 
-\bibitem[Bonawitz and Griffiths(2010)]{bonawitz2010deconfounding}
-Bonawitz, E.~B., \& Griffiths, T.~L. (2010). Deconfounding hypothesis generation and evaluation in Bayesian
-models. \textit{Proceedings of the 32nd Annual Conference of the Cognitive Science Society}.
 
-\bibitem[Bowers and Davis(2012)]{bowers2012bayesian}
-Bowers, J.~S., \& Davis, C.~J. (2012). Bayesian just-so stories in psychology and neuroscience.
-\textit{Psychological Bulletin}, 138(3), 389--414.
-
-\bibitem[Dasgupta et~al.(2017)]{dasgupta2017hypotheses}
-Dasgupta, I., Schulz, E., \& Gershman, S.~J. (2017). Where do hypotheses come from? \textit{Cognitive
-Psychology}, 96, 1--25.
-
-\bibitem[Griffiths et~al.(2012)]{griffiths2012bayesians}
-Griffiths, T.~L., Chater, N., Norris, D., \& Pouget, A. (2012). How the Bayesians got their beliefs (and what
-those beliefs actually are). \textit{Psychological Bulletin}, 138(3), 415--422.
-
-\bibitem[Jones and Love(2011)]{jones2011bayesian}
-Jones, M., \& Love, B.~C. (2011). Bayesian fundamentalism or enlightenment? On the explanatory status and
-theoretical contributions of Bayesian models of cognition. \textit{Behavioral and Brain Sciences}, 34(4),
-169--188.
-
-\bibitem[Kelly(1979)]{kelly1979reversibility}
-Kelly, F.~P. (1979). \textit{Reversibility and Stochastic Networks}. Wiley.
-
-\bibitem[Lake et~al.(2026)]{lake2026hybrid}
-Lake, B.~M., Jagadish, A.~K., \& Jiang, G. (2026). More accurate behavioral predictions with hybrid
-Bayesian-connectionist models. \textit{arXiv:2608.22154}.
-
-\bibitem[Luce(1959)]{luce1959individual}
-Luce, R.~D. (1959). \textit{Individual Choice Behavior: A Theoretical Analysis}. Wiley.
-
-\bibitem[Navarro et~al.(2012)]{navarro2012sampling}
-Navarro, D.~J., Dry, M.~J., \& Lee, M.~D. (2012). Sampling assumptions in inductive generalization.
-\textit{Cognitive Science}, 36(2), 187--223.
-
-\bibitem[OEIS Foundation(2026)]{oeis}
-OEIS Foundation Inc. (2026). \textit{The On-Line Encyclopedia of Integer Sequences}. https://oeis.org (snapshot of
-1 November 2026).
-
-\bibitem[Rosch(1975)]{rosch1975cognitive}
-Rosch, E. (1975). Cognitive reference points. \textit{Cognitive Psychology}, 7(4), 532--547.
-
-\bibitem[Sanborn and Chater(2016)]{sanborn2016bayesian}
-Sanborn, A.~N., \& Chater, N. (2016). Bayesian brains without probabilities. \textit{Trends in Cognitive
-Sciences}, 20(12), 883--893.
-
-\bibitem[Shafto et~al.(2014)]{shafto2014rational}
-Shafto, P., Goodman, N.~D., \& Griffiths, T.~L. (2014). A rational account of pedagogical reasoning: Teaching
-by, and learning from, examples. \textit{Cognitive Psychology}, 71, 55--89.
-
-\bibitem[Shepard(1987)]{shepard1987toward}
-Shepard, R.~N. (1987). Toward a universal law of generalization for psychological science. \textit{Science},
-237(4820), 1317--1323.
-
-\bibitem[Tenenbaum(2000)]{tenenbaum2000rules}
-Tenenbaum, J.~B. (2000). Rules and similarity in concept learning. \textit{Advances in Neural Information
-Processing Systems 12}.
-
-\bibitem[Tenenbaum and Griffiths(2001)]{tenenbaum2001generalization}
-Tenenbaum, J.~B., \& Griffiths, T.~L. (2001). Generalization, similarity, and Bayesian inference.
-\textit{Behavioral and Brain Sciences}, 24(4), 629--640.
-
-\bibitem[Tversky(1977)]{tversky1977features}
-Tversky, A. (1977). Features of similarity. \textit{Psychological Review}, 84(4), 327--352.
-
-\bibitem[Xu and Tenenbaum(2007)]{xu2007word}
-Xu, F., \& Tenenbaum, J.~B. (2007). Word learning as Bayesian inference. \textit{Psychological Review},
-114(2), 245--272.
-
-\end{thebibliography}
 \end{document}

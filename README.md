@@ -7,7 +7,7 @@ or hypothesis space, and runs them on Claude Haiku as model participants and on 
 (Bigelow & Piantadosi, 2016). Haiku generalizes like people but fails the tests: the example shown changes which
 hypotheses are considered. An instruction that examples were drawn at random does not remove the effect.
 
-The write-up is `paper/main.tex` (pdflatex; `fig1.pdf` and `fig2.pdf` sit next to it).
+The write-up is `paper/main.tex`, in CogSci proceedings format (pdflatex + bibtex; `cogsci.sty`, `references.bib`, `fig1.pdf` and `fig2.pdf` sit next to it).
 
 ## Layout
 
@@ -19,7 +19,7 @@ The write-up is `paper/main.tex` (pdflatex; `fig1.pdf` and `fig2.pdf` sit next t
 | `scripts/e0_*`–`e6_*` | Phase 2 experiments on the OEIS learner (see `docs/REPORT_PHASE2.md`) |
 | `scripts/e7_llm/` | First LLM pilot (subagent participants) |
 | `scripts/e8_rigor/` | Derivation checks and power analyses for the prior-free tests |
-| `scripts/e9_api/` | Haiku API experiments and analyses: exchange-rate test (`exch*.py`), rule-level test (`rules.py`), size principle (`size*.py`), sampling-instruction manipulation (`exp_sampling.py`, `e10_analyze.py`), paper figures (`paper_figs.py`) |
+| `scripts/e9_api/` | Haiku API experiments and analyses: exchange-rate test (`exch*.py`), rule-level test (`rules.py`), size principle (`size*.py`), sampling-instruction manipulation (`exp_sampling.py`, `e10_analyze.py`), paper figure data (`export_fig_data.py`; figures drawn by `paper/figures/make_figs.py`) |
 | `data/e9_api/`, `data/e10_sampling/` | Raw Haiku responses, one JSON line per call (append-only logs) |
 | `data/` (other) | Built OEIS environment and cached predictions |
 | `results/` | JSON and markdown outputs of each analysis |
