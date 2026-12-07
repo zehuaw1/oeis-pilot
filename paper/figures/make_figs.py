@@ -116,6 +116,10 @@ def ncell(ax, x, txt):
     ax.text(x, 0.81, txt, ha="center", va="center", fontsize=6.5, color=MUTED)
 
 
+def bayes_tag(ax, x):
+    ax.text(x, 1.04, "Bayes", ha="right", va="bottom", fontsize=6.5, color=MUTED)
+
+
 def rule_odds_panel(ax, conds, dodge=0.0):
     shown = sorted(po.shown.unique())
     for k, c in enumerate(conds):
@@ -135,7 +139,7 @@ def rule_odds_panel(ax, conds, dodge=0.0):
 
 def top_legend(fig, items):
     hs = [Line2D([], [], ls="none", marker=MRK[g], ms=5, mfc=COL[g], mec=COL[g], label=l) for g, l in items]
-    hs.append(Patch(facecolor=BAND, edgecolor="none", label="Bayesian null, 95%"))
+    hs.append(Patch(facecolor=BAND, edgecolor="none", label="Bayesian range (95%)"))
     fig.legend(handles=hs, loc="lower center", bbox_to_anchor=(0.5, 0.99), ncol=len(hs),
                handletextpad=0.4, columnspacing=1.6, handlelength=1.2)
 
@@ -149,7 +153,7 @@ full = ["humans", "quick", "thinking"]
 for i, g in enumerate(full):
     band(ax, i, ex.loc[g, "null_lo"], ex.loc[g, "null_hi"])
     point(ax, i, ex.loc[g, "ratio"], ex.loc[g, "boot_lo"], ex.loc[g, "boot_hi"], g)
-    ncell(ax, i, f"$n$={NCELL[g]}")
+    ncell(ax, i, NCELL[g])
 xs = [0, 1, 2]
 if SHOW_HUMAN_N:
     ax.axvline(2.6, color=GRID, lw=0.8, zorder=0)
@@ -157,13 +161,14 @@ if SHOW_HUMAN_N:
         x = 3.2 + j; r = ex.loc[f"{g}_at_human_n"]
         band(ax, x, r["null_lo"], r["null_hi"])
         point(ax, x, r["ratio"], r["sub_lo"], r["sub_hi"], g, hollow=True, ms=4.0)
-        ncell(ax, x, "$n$=10")
+        ncell(ax, x, "10")
         xs.append(x)
-    ax.set_xticks([1, 3.7]); ax.set_xticklabels(["all data", "Haiku cut to\nhuman $n$"], fontsize=7, linespacing=1.0)
+    ax.set_xticks([1, 3.7]); ax.set_xticklabels(["all data", "Haiku cut to\nhuman size"], fontsize=7, linespacing=1.0)
 else:
     ax.set_xticks([1]); ax.set_xticklabels(["all data"], fontsize=7)
 ax.tick_params(axis="x", length=0)
 ax.set_xlim(-0.55, xs[-1] + 0.55)
+bayes_tag(ax, xs[-1] + 0.5)
 ax.set_title("A   Exchange-rate test")
 
 ax = axs[1]
@@ -171,7 +176,7 @@ rule_odds_panel(ax, ["original"])
 d = po[po.condition == "original"]
 g1, df1, p1 = g_test(d)
 ax.axhline(flat_line(d), color=MUTED, lw=0.8, ls=(0, (3, 2)), zorder=1)
-ax.text(0.02, 0.98, f"dashed: pooled level (Bayes)\n$G$({df1}) = {g1:.0f},  $p$ < .001",
+ax.text(0.02, 0.98, f"dashed: one flat level (Bayes allows any)\nequal odds rejected, $p$ < .001",
         transform=ax.transAxes, ha="left", va="top", fontsize=7, color=MUTED)
 ax.set_title("B   Rule odds: primes vs. odd numbers")
 
@@ -211,34 +216,35 @@ for i, c in enumerate(conds):
     point(ax, i, exm.loc[c, "ratio"], exm.loc[c, "boot_lo"], exm.loc[c, "boot_hi"], c)
 ax.set_xticks(range(3)); ax.set_xticklabels([LAB[c] for c in conds], fontsize=7)
 ax.set_xlim(-0.55, 2.55)
+bayes_tag(ax, 2.5)
 ax.set_title("A   Exchange-rate test")
 
 ax = axs[1]
 for i, c in enumerate(conds):
     ax.fill_between([i - 0.3, i + 0.3], 0, rs.loc[c, "null_95"], color=BAND, lw=0, zorder=2)
     ax.plot(i, rs.loc[c, "Q_per_df"], MRK[c], ms=5.0, mfc=COL[c], mec=COL[c], zorder=4)
-    ax.text(i, 0.08, f"df {rs.loc[c, 'df']}", ha="center", va="bottom", fontsize=6.5, color=MUTED)
 ax.set_xticks(range(3)); ax.set_xticklabels([LAB[c] for c in conds], fontsize=7); ax.set_xlim(-0.55, 2.55)
 ax.set_ylim(0, 5.5); ax.grid(axis="y", color=GRID, lw=0.5, zorder=0)
 ax.set_ylabel(r"rule-odds heterogeneity ($Q$/df)")
 ax.set_title("B   Rule-odds test")
 
 ax = axs[2]
-rule_odds_panel(ax, conds, dodge=0.24)
+cconds = ["original", "random"]   # teacher omitted here for legibility; it is in panels A and B
+rule_odds_panel(ax, cconds, dodge=0.22)
 lims = [jeffreys_logit(d.n_primes.values, (d.n_primes + d.n_odds).values)
-        for d in (po[po.condition == c] for c in conds)]
+        for d in (po[po.condition == c] for c in cconds)]
 TOP = 7.0   # one zero-count cell (teacher, shown 23: 50 primes, 0 odds) has an upper bound near 11; clip it
-ax.set_ylim(min(l.min() for l, _ in lims) - 0.3, TOP)
-for k, c in enumerate(conds):
+ax.set_ylim(min(l.min() for l, _ in lims) - 0.3, min(TOP, max(h.max() for _, h in lims) + 0.3))
+for k, c in enumerate(cconds):
     d = po[po.condition == c].sort_values("shown").reset_index(drop=True)
     for i, (k1, n1) in enumerate(zip(d.n_primes, d.n_odds)):
         if jeffreys_logit(k1, k1 + n1)[1] > TOP:
-            x = i + (k - 1) * 0.24
+            x = i + (k - 0.5) * 0.22
             ax.annotate(f"{k1}:{n1}", xy=(x, TOP), xytext=(x + 0.45, TOP - 0.6), fontsize=6.5, color=MUTED,
                         ha="left", va="center", arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.5))
 ax.set_title("C   Rule odds: primes vs. odd numbers")
 
-top_legend(fig, (("teacher", "Teacher wording"), ("original", "Original wording (= thinking mode)"),
+top_legend(fig, (("teacher", "Teacher wording"), ("original", "Original wording"),
                  ("random", "Explicit-random wording")))
 fig.savefig(OUT / "fig2.pdf"); fig.savefig(OUT / "fig2.png", dpi=300)
 

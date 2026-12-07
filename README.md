@@ -1,4 +1,4 @@
-# Examples Choose Their Hypotheses
+# Looking Bayesian Is Not Being Bayesian: Prior-Free Tests of Generalization in the Number Game
 
 9.66 final project (Zehua Wang). Does a learner whose number-game generalizations look like people's have to be
 Bayesian underneath? Phase 1 builds a Bayesian number-game learner on hypotheses taken from the OEIS and finds the

@@ -50,7 +50,7 @@
 %%appearance of your paper in the Proceedings.
 
 
-\title{Prior-Free Tests of Bayesian Generalization in the Number Game}
+\title{Looking Bayesian Is Not Being Bayesian:\\ Prior-Free Tests of Generalization in the Number Game}
 
 \author{{\large \bf Zehua Wang (zehuaw@mit.edu)}}
 
@@ -268,13 +268,13 @@ Such a lapse is absorbed by $a_x$ and cannot create an exchange-rate violation (
 simulated Bayesian data of the same size (log scale; 1 is what Bayes predicts for any prior). The test compares each point
 with its gray band, the 95\% range of the ratio in 500 data sets simulated from the nearest Bayesian learner at the
 same sample size. Error bars are 95\% bootstrap intervals over the 55 shown examples. Because sparse data push the
-ratio toward 1, ratios are comparable only at equal $n$ (here $n$ counts responses per cell, printed below each point, not examples). Hollow markers cut
-Haiku's data to the human $n$; their bars span the middle 95\% of 100 subsamples (a spread, not a confidence
+ratio toward 1, ratios are comparable only at equal numbers of responses per cell (printed below each point). Hollow markers cut
+Haiku's data to the human number of responses per cell; their bars span the middle 95\% of 100 subsamples (a spread, not a confidence
 interval), and all 100 subsamples lie above their own band.
 \textbf{B}~Thinking mode: log odds of naming ``primes'' rather than ``odd numbers'' for each shown odd prime, with
 95\% Jeffreys intervals on the share of ``primes'' among answers naming either rule. This is one of the 63 rule pairs
 in the rule-odds test. Bayes allows a flat line at any height; the dashed line is the pooled level, one such flat
-line, and a likelihood-ratio test of equal odds rejects it ($G$ in the panel is that test's statistic, on 14 df). \textbf{C}~Excess narrowing: for example sets $X$ and $X^+ = X \cup \{y\}$, the share of numbers accepted
+line, and a likelihood-ratio test of equal odds across the shown examples rejects it. \textbf{C}~Excess narrowing: for example sets $X$ and $X^+ = X \cup \{y\}$, the share of numbers accepted
 by learners shown $X$ who also accepted $y$, minus the share accepted by learners shown $X^+$. Answers naming only the
 examples are removed. Small dots are nested pairs with at least 5 learners in each group (56 of the 111 for people, 106 for quick mode, 90 for thinking mode); large markers are means with 95\% bootstrap intervals that
 resample the smaller set $X$, keeping all of its pairs together. The dashed line at zero is a learner with no
@@ -410,12 +410,10 @@ Before collecting the data, I wrote down the cue account's prediction that most 
 All conditions have 50 answers per cell. \textbf{A}~Exchange-rate ratio as in Fig.~\ref{fig:main}A. The
 intervals overlap, so the contrasts between conditions are tested on paired bootstrap differences in the text (200 null draws each).
 \textbf{B}~Rule-odds heterogeneity ($Q$/df, no interval computed). Gray bars reach the 95th percentile of 200
-simulated Bayesian learners with a fitted prior; degrees of freedom differ because each condition yields a
-different set of recurring rules. \textbf{C}~Log odds of ``primes'' to ``odd numbers'' for each shown prime, with
-95\% Jeffreys intervals (points offset sideways). The instruction shifts the overall level, which Bayes allows,
+simulated Bayesian learners with a fitted prior. \textbf{C}~Log odds of ``primes'' to ``odd numbers'' for each shown prime
+under the original and explicit-random wordings, with 95\% Jeffreys intervals (points offset sideways). The instruction shifts the overall level, which Bayes allows,
 but the swings between examples, which Bayes forbids, remain in every condition (likelihood-ratio test of equal
-odds, $p < 10^{-9}$ in each). One teacher cell (shown 23: 50 primes, 0 odd numbers) has an open upper bound and is
-clipped.}
+odds, $p < 10^{-9}$ in each, including the teacher wording, which is left out here for legibility).}
 \label{fig:manip}
 \end{figure*}
 
